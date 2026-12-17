@@ -1,0 +1,124 @@
+rep,id,mode,token,context,classification
+0,Q06,no_data,18.00,"Beban puncak rumah tangga biasanya terjadi sekitar **pukul 18.00 sampai 21.00**, saat penghuni pulang ke",generic illustrative value
+0,Q06,no_data,21.00,"Beban puncak rumah tangga biasanya terjadi sekitar **pukul 18.00 sampai 21.00**, saat penghuni pulang kerja atau seko",generic illustrative value
+0,Q07,tools,"32,8","Perkiraan rata-rata konsumsi harian di Desember 2010 sekitar **32,8 kWh/hari**.  - **Prediksi total Desembe",correct derivation (forecast total/31; wrong tool for question)
+0,Q07,tools,31,"*32,8 kWh/hari**.  - **Prediksi total Desember 2010:** 1.015,2 kWh (≈ 1.015,2 ÷ 31 hari) - **Perkiraan biaya:** Rp 1.466.6",date or period
+0,Q07,no_data,31,Wh bulan Desember. - **Hitung manual:** rata-rata harian = total kWh Desember ÷ 31.  Jika Anda memberikan total kWh Desemb,generic illustrative value
+0,Q09,tools,406.500," pada periode 28 Oktober sampai 26 November 2010. Perkiraan biayanya sekitar Rp 406.500 dengan tarif Rp 1.444,70/kWh.  Urutan k",rounded tool value
+0,Q11,tools,30,"Rp 24.868**.  - **Periode:** 28 Oktober 2010 s.d. 26 November 2010 pukul 21:00 (30 hari terakhir). - **Status:** Estimasi,",date or period
+0,Q11,no_data,"0,8","gantung jenis dan ukurannya. Perkiraan kasarnya:  - **Kulkas 1 pintu:** sekitar 0,8–1,2 kWh per hari (±25–35 kWh per bulan)",generic illustrative value
+0,Q11,no_data,"1,2","ung jenis dan ukurannya. Perkiraan kasarnya:  - **Kulkas 1 pintu:** sekitar 0,8–1,2 kWh per hari (±25–35 kWh per bulan) - *",generic illustrative value
+0,Q11,no_data,25,"nnya. Perkiraan kasarnya:  - **Kulkas 1 pintu:** sekitar 0,8–1,2 kWh per hari (±25–35 kWh per bulan) - **Kulkas 2 pintu (n",generic illustrative value
+0,Q11,no_data,35,"a. Perkiraan kasarnya:  - **Kulkas 1 pintu:** sekitar 0,8–1,2 kWh per hari (±25–35 kWh per bulan) - **Kulkas 2 pintu (non-",generic illustrative value
+0,Q11,no_data,"1,5"," per hari (±25–35 kWh per bulan) - **Kulkas 2 pintu (non-inverter):** sekitar 1–1,5 kWh per hari (±30–45 kWh per bulan) - *",generic illustrative value
+0,Q11,no_data,30,"Wh per bulan) - **Kulkas 2 pintu (non-inverter):** sekitar 1–1,5 kWh per hari (±30–45 kWh per bulan) - **Kulkas 2 pintu in",generic illustrative value
+0,Q11,no_data,45,"per bulan) - **Kulkas 2 pintu (non-inverter):** sekitar 1–1,5 kWh per hari (±30–45 kWh per bulan) - **Kulkas 2 pintu inver",generic illustrative value
+0,Q11,no_data,"0,5","–1,5 kWh per hari (±30–45 kWh per bulan) - **Kulkas 2 pintu inverter:** sekitar 0,5–0,9 kWh per hari (±15–27 kWh per bulan)",generic illustrative value
+0,Q11,no_data,"0,9"," kWh per hari (±30–45 kWh per bulan) - **Kulkas 2 pintu inverter:** sekitar 0,5–0,9 kWh per hari (±15–27 kWh per bulan)  Un",generic illustrative value
+0,Q11,no_data,15,"45 kWh per bulan) - **Kulkas 2 pintu inverter:** sekitar 0,5–0,9 kWh per hari (±15–27 kWh per bulan)  Untuk perhitungan ya",generic illustrative value
+0,Q11,no_data,27,"kWh per bulan) - **Kulkas 2 pintu inverter:** sekitar 0,5–0,9 kWh per hari (±15–27 kWh per bulan)  Untuk perhitungan yang ",generic illustrative value
+0,Q11,no_data,1000,"rhitungan yang lebih akurat, gunakan rumus:  **kWh = Daya (W) × Jam pemakaian ÷ 1000**  Daya kompresor biasanya tertera di l",generic illustrative value
+0,Q12,context,67.901,"* 47,0 kWh (terukur, dari sub-meter) - **Biaya:** 47,0 kWh × Rp 1.444,70 ≈ **Rp 67.901**  Angka ini bersifat terukur untuk kel",correct calculation (47.0 x 1444.70)
+0,Q12,no_data,500,"us perkiraan:** Daya (kW) × jam pemakaian × tarif per kWh. Misalnya, mesin cuci 500 W dipakai 1 jam per hari selama 30 hari",generic illustrative value
+0,Q12,no_data,"0,5","rif per kWh. Misalnya, mesin cuci 500 W dipakai 1 jam per hari selama 30 hari = 0,5 kW × 1 jam × 30 = 15 kWh. Dikalikan tar",generic illustrative value
+0,Q12,no_data,15," mesin cuci 500 W dipakai 1 jam per hari selama 30 hari = 0,5 kW × 1 jam × 30 = 15 kWh. Dikalikan tarif PLN (misalnya Rp1.",generic illustrative value
+0,Q12,no_data,900,"30 = 15 kWh. Dikalikan tarif PLN (misalnya Rp1.444,70/kWh untuk golongan R-1/TR 900 VA), hasilnya sekitar Rp21.670. - **Men",generic illustrative value
+0,Q12,no_data,21.670," PLN (misalnya Rp1.444,70/kWh untuk golongan R-1/TR 900 VA), hasilnya sekitar Rp21.670. - **Mengecek tagihan PLN** atau aplika",generic illustrative value
+0,Q13,no_data,1000,kan dengan rumus:  **kWh = daya (watt) × jam pemakaian per hari × jumlah hari ÷ 1000**  Contoh: AC 1 PK (sekitar 900 W) yang,generic illustrative value
+0,Q13,no_data,900,watt) × jam pemakaian per hari × jumlah hari ÷ 1000**  Contoh: AC 1 PK (sekitar 900 W) yang menyala 8 jam sehari selama 30 ,generic illustrative value
+0,Q13,no_data,900,watt) × jam pemakaian per hari × jumlah hari ÷ 1000**  Contoh: AC 1 PK (sekitar 900 W) yang menyala 8 jam sehari selama 30 ,generic illustrative value
+0,Q13,no_data,1000,kan dengan rumus:  **kWh = daya (watt) × jam pemakaian per hari × jumlah hari ÷ 1000**  Contoh: AC 1 PK (sekitar 900 W) yang,generic illustrative value
+0,Q13,no_data,216,ekitar 900 W) yang menyala 8 jam sehari selama 30 hari: 900 × 8 × 30 ÷ 1000 = **216 kWh**  Jika Anda memberi tahu daya pera,generic illustrative value
+0,Q14,no_data,1000,"pasti. Tapi rumusnya sederhana:  **kWh = Daya (watt) × Jam pemakaian per hari ÷ 1000**  **Contoh:** - Lampu LED 10 W, menyal",generic illustrative value
+0,Q14,no_data,1000,"pasti. Tapi rumusnya sederhana:  **kWh = Daya (watt) × Jam pemakaian per hari ÷ 1000**  **Contoh:** - Lampu LED 10 W, menyal",generic illustrative value
+0,Q14,no_data,"1,5","h:** - Lampu LED 10 W, menyala 5 jam/hari: 10 × 5 ÷ 1000 = **0,05 kWh/hari** (± 1,5 kWh/bulan) - Lampu pijar 60 W, menyala ",generic illustrative value
+0,Q14,no_data,60,"a 5 jam/hari: 10 × 5 ÷ 1000 = **0,05 kWh/hari** (± 1,5 kWh/bulan) - Lampu pijar 60 W, menyala 5 jam/hari: 60 × 5 ÷ 1000 = ",generic illustrative value
+0,Q14,no_data,60,"a 5 jam/hari: 10 × 5 ÷ 1000 = **0,05 kWh/hari** (± 1,5 kWh/bulan) - Lampu pijar 60 W, menyala 5 jam/hari: 60 × 5 ÷ 1000 = ",generic illustrative value
+0,Q14,no_data,1000,"pasti. Tapi rumusnya sederhana:  **kWh = Daya (watt) × Jam pemakaian per hari ÷ 1000**  **Contoh:** - Lampu LED 10 W, menyal",generic illustrative value
+0,Q14,no_data,"0,3","i** (± 1,5 kWh/bulan) - Lampu pijar 60 W, menyala 5 jam/hari: 60 × 5 ÷ 1000 = **0,3 kWh/hari** (± 9 kWh/bulan)  Kalau Anda ",generic illustrative value
+0,Q15,no_data,32,umsi listrik TV tergantung jenis dan ukurannya. Perkiraan kasarnya:  - **TV LED 32 inci:** sekitar 30–50 watt - **TV LED 4,generic illustrative value
+0,Q15,no_data,30,gantung jenis dan ukurannya. Perkiraan kasarnya:  - **TV LED 32 inci:** sekitar 30–50 watt - **TV LED 43 inci:** sekitar 5,generic illustrative value
+0,Q15,no_data,50,tung jenis dan ukurannya. Perkiraan kasarnya:  - **TV LED 32 inci:** sekitar 30–50 watt - **TV LED 43 inci:** sekitar 50–8,generic illustrative value
+0,Q15,no_data,43,annya. Perkiraan kasarnya:  - **TV LED 32 inci:** sekitar 30–50 watt - **TV LED 43 inci:** sekitar 50–80 watt - **TV LED 5,generic illustrative value
+0,Q15,no_data,50,tung jenis dan ukurannya. Perkiraan kasarnya:  - **TV LED 32 inci:** sekitar 30–50 watt - **TV LED 43 inci:** sekitar 50–8,generic illustrative value
+0,Q15,no_data,80,nya:  - **TV LED 32 inci:** sekitar 30–50 watt - **TV LED 43 inci:** sekitar 50–80 watt - **TV LED 55 inci:** sekitar 80–1,generic illustrative value
+0,Q15,no_data,55, inci:** sekitar 30–50 watt - **TV LED 43 inci:** sekitar 50–80 watt - **TV LED 55 inci:** sekitar 80–120 watt - **TV OLED,generic illustrative value
+0,Q15,no_data,80,nya:  - **TV LED 32 inci:** sekitar 30–50 watt - **TV LED 43 inci:** sekitar 50–80 watt - **TV LED 55 inci:** sekitar 80–1,generic illustrative value
+0,Q15,no_data,120, watt - **TV LED 43 inci:** sekitar 50–80 watt - **TV LED 55 inci:** sekitar 80–120 watt - **TV OLED/QLED 55–65 inci:** sek,generic illustrative value
+0,Q15,no_data,55, inci:** sekitar 30–50 watt - **TV LED 43 inci:** sekitar 50–80 watt - **TV LED 55 inci:** sekitar 80–120 watt - **TV OLED,generic illustrative value
+0,Q15,no_data,65,ekitar 50–80 watt - **TV LED 55 inci:** sekitar 80–120 watt - **TV OLED/QLED 55–65 inci:** sekitar 100–150 watt - **Mode s,generic illustrative value
+0,Q15,no_data,100," **TV LED 55 inci:** sekitar 80–120 watt - **TV OLED/QLED 55–65 inci:** sekitar 100–150 watt - **Mode standby:** sekitar 0,",generic illustrative value
+0,Q15,no_data,150,"V LED 55 inci:** sekitar 80–120 watt - **TV OLED/QLED 55–65 inci:** sekitar 100–150 watt - **Mode standby:** sekitar 0,5–3 ",generic illustrative value
+0,Q15,no_data,"0,5","- **TV OLED/QLED 55–65 inci:** sekitar 100–150 watt - **Mode standby:** sekitar 0,5–3 watt  **Contoh perhitungan:** TV LED ",generic illustrative value
+0,Q15,no_data,43,annya. Perkiraan kasarnya:  - **TV LED 32 inci:** sekitar 30–50 watt - **TV LED 43 inci:** sekitar 50–80 watt - **TV LED 5,generic illustrative value
+0,Q15,no_data,60,"- **Mode standby:** sekitar 0,5–3 watt  **Contoh perhitungan:** TV LED 43 inci (60 W) menyala 5 jam sehari, maka konsumsin",generic illustrative value
+0,Q15,no_data,"0,3","toh perhitungan:** TV LED 43 inci (60 W) menyala 5 jam sehari, maka konsumsinya 0,3 kWh per hari, atau sekitar 9 kWh per bu",generic illustrative value
+0,Q15,no_data,900,"tau sekitar 9 kWh per bulan. Dengan tarif PLN sekitar Rp1.444/kWh (golongan R-1 900 VA), biayanya sekitar Rp13.000 per bula",generic illustrative value
+0,Q15,no_data,13.000," Dengan tarif PLN sekitar Rp1.444/kWh (golongan R-1 900 VA), biayanya sekitar Rp13.000 per bulan.  Untuk angka pasti, cek labe",generic illustrative value
+0,Q16,tools,26," × Rp 1.444,70/kWh).  - **Sudah terpakai (aktual):** 744,9 kWh sampai sekarang (26 November 2010, 21:00) - **Sisa bulan (p",date or period
+0,Q16,no_data,900,"da.  Jika Anda memberi tahu pemakaian kWh bulan ini dan golongan daya (misalnya 900 VA atau 1300 VA), saya bisa bantu hitun",generic illustrative value
+0,Q16,no_data,1300,"da memberi tahu pemakaian kWh bulan ini dan golongan daya (misalnya 900 VA atau 1300 VA), saya bisa bantu hitung perkiraanny",generic illustrative value
+0,Q18,no_data,900,"ta meteran** dari smart meter/aplikasi PLN, atau - **Daya terpasang** (misalnya 900 VA, 1300 VA) dan **tarif per kWh** yang",generic illustrative value
+0,Q18,no_data,1300,"an** dari smart meter/aplikasi PLN, atau - **Daya terpasang** (misalnya 900 VA, 1300 VA) dan **tarif per kWh** yang berlaku.",generic illustrative value
+0,Q18,no_data,577.880,"aian rata-rata 200 kWh/bulan dengan tarif Rp1.444,70/kWh menghasilkan sekitar Rp577.880 per bulan, atau sekitar Rp1.155.760 unt",incorrect illustrative value (200 kWh x 1444.70 = 288940)
+0,Q18,no_data,1.155.760,"n tarif Rp1.444,70/kWh menghasilkan sekitar Rp577.880 per bulan, atau sekitar Rp1.155.760 untuk 2 bulan. Angka ini belum termasuk",incorrect illustrative value (200 kWh x 1444.70 = 288940)
+0,Q19,tools,26,"emen.  Ini adalah prediksi, bukan data aktual. Data yang tersedia berakhir pada 26 November 2010.",date or period
+0,Q19,no_data,900,atatan meteran atau arsip tagihan. 2. **Golongan tarif dan daya** (misalnya R-1/900 VA atau R-1/1300 VA) untuk tarif per kW,generic illustrative value
+0,Q19,no_data,1300,tau arsip tagihan. 2. **Golongan tarif dan daya** (misalnya R-1/900 VA atau R-1/1300 VA) untuk tarif per kWh yang berlaku sa,generic illustrative value
+0,Q20,tools,"6,6 juta","jumlahkan batas bawah dan atas tiap bulan, total berada di kisaran sekitar **Rp 6,6 juta – Rp 9,0 juta**. Ini penjumlahan sederh",correct derivation (sum of monthly ranges)
+0,Q20,no_data,900,tagihan terakhir. 2. **Golongan daya dan tarif per kWh** PLN Anda (misalnya R-1/900 VA atau R-1/2200 VA). 3. **Perkiraan pe,generic illustrative value
+0,Q20,no_data,2200,. 2. **Golongan daya dan tarif per kWh** PLN Anda (misalnya R-1/900 VA atau R-1/2200 VA). 3. **Perkiraan perubahan pemakaian,generic illustrative value
+0,Q22,tools,"89,6","010 | 31,4 | | 28 Nov 2010 | 29,8 | | 29 Nov 2010 | 28,4 |  - **Total 3 hari:** 89,6 kWh, sekitar Rp 129.430 (pada tarif Rp ",correct derivation (sum of daily values)
+0,Q22,tools,129.430," 2010 | 29,8 | | 29 Nov 2010 | 28,4 |  - **Total 3 hari:** 89,6 kWh, sekitar Rp 129.430 (pada tarif Rp 1.444,70/kWh). - **Beban",correct derivation (total cost minus remaining hours)
+0,Q22,no_data,12,"di rumah.  Sebagai gambaran kasar, rumah tipe sedang biasanya memakai sekitar 8–12 kWh per hari. Jika Anda memberi data ri",generic illustrative value
+0,Q23,no_data,18.00," beban listrik rumah tangga biasanya **tertinggi pada malam hari, sekitar pukul 18.00–22.00**, saat memasak, lampu menyala, d",generic illustrative value
+0,Q23,no_data,22.00," listrik rumah tangga biasanya **tertinggi pada malam hari, sekitar pukul 18.00–22.00**, saat memasak, lampu menyala, dan AC ",generic illustrative value
+0,Q24,tools,1.94, Forest | 0.425 | 0.615 | 67.17 | 8.94 | | MLP | 0.444 | 0.654 | **63.40** | **-1.94** | | Seasonal Naive | 0.552 | 0.841 | ,rounded tool value
+0,Q24,tools,"1,94","/RMSE. Dari sisi total energi, MLP paling dekat dengan pemakaian aktual (error -1,94%), sedangkan Gradient Boosting paling j",rounded tool value
+0,Q26,no_data,50,an pemakaian harian** dengan rata-rata Anda. Hari dengan lonjakan lebih dari 30–50% biasanya perlu diperiksa. - **Memeriks,generic illustrative value
+0,Q27,tools,16,"27%** data kosong, yaitu **438 dari 34.589 jam** dalam dataset (rentang 2006-12-16 s/d 2010-11-26, resolusi per jam).  Car",date or period
+0,Q27,tools,11,"osong, yaitu **438 dari 34.589 jam** dalam dataset (rentang 2006-12-16 s/d 2010-11-26, resolusi per jam).  Cara pengisiann",date or period
+0,Q27,tools,26,"ng, yaitu **438 dari 34.589 jam** dalam dataset (rentang 2006-12-16 s/d 2010-11-26, resolusi per jam).  Cara pengisiannya:",date or period
+0,Q27,no_data,100,osong.  Rumus dasarnya: **% data kosong = (jumlah nilai kosong ÷ total nilai) × 100**,generic illustrative value
+0,Q31,tools,16, menghitung konsumsi untuk tahun 2012 karena data dashboard hanya tersedia dari 16 Desember 2006 sampai 26 November 2010. ,date or period
+0,Q31,tools,26,"uk tahun 2012 karena data dashboard hanya tersedia dari 16 Desember 2006 sampai 26 November 2010. Waktu ""sekarang"" di sist",date or period
+0,Q31,tools,26,"uk tahun 2012 karena data dashboard hanya tersedia dari 16 Desember 2006 sampai 26 November 2010. Waktu ""sekarang"" di sist",date or period
+0,Q31,tools,26,"uk tahun 2012 karena data dashboard hanya tersedia dari 16 Desember 2006 sampai 26 November 2010. Waktu ""sekarang"" di sist",date or period
+0,Q32,no_data,20,"aat ini Presiden Republik Indonesia adalah Prabowo Subianto, yang dilantik pada 20 Oktober 2024 bersama Wakil Presiden Gib",generic illustrative value
+1,Q07,tools,"32,7","esember 2010:** total **1.015,2 kWh**. Jika dibagi 31 hari, rata-rata sekitar **32,7 kWh/hari**. Ini angka turunan dari tota",correct derivation
+1,Q11,tools,30,Perkiraan pemakaian kulkas dalam 30 hari terakhir (28 Okt 2010 s/d 26 Nov 2,date or period
+1,Q24,tools,"1,94","ARIMA | 0,427 | 0,614 | 65,88 | 4,381 | | MLP | 0,444 | 0,654 | **63,397** | **-1,94** | | Seasonal Naive | 0,552 | 0,841 | ",rounded tool value
+1,Q27,tools,16,"eptember 2010 (87 jam).  Persentase ini dihitung dari data yang tersedia, yaitu 16 Desember 2006 sampai 26 November 2010.",date or period
+1,Q27,tools,26," Persentase ini dihitung dari data yang tersedia, yaitu 16 Desember 2006 sampai 26 November 2010.",date or period
+1,Q28,tools,16,"i **22 Agustus 2010 pukul 21:00**.  Konteks dari data kualitas (periode 2006-12-16 s/d 2010-11-26, resolusi per jam): - To",date or period
+1,Q28,tools,11,"us 2010 pukul 21:00**.  Konteks dari data kualitas (periode 2006-12-16 s/d 2010-11-26, resolusi per jam): - Total jam dala",date or period
+1,Q28,tools,26,"2010 pukul 21:00**.  Konteks dari data kualitas (periode 2006-12-16 s/d 2010-11-26, resolusi per jam): - Total jam dalam d",date or period
+1,Q31,tools,16,"Data untuk tahun 2012 tidak tersedia. Dataset rumah ini hanya mencakup 16 Desember 2006 sampai 26 November 2010, ",date or period
+1,Q31,tools,26,"n 2012 tidak tersedia. Dataset rumah ini hanya mencakup 16 Desember 2006 sampai 26 November 2010, dan waktu ""sekarang"" di ",date or period
+1,Q31,tools,26,"n 2012 tidak tersedia. Dataset rumah ini hanya mencakup 16 Desember 2006 sampai 26 November 2010, dan waktu ""sekarang"" di ",date or period
+1,Q31,tools,26,"n 2012 tidak tersedia. Dataset rumah ini hanya mencakup 16 Desember 2006 sampai 26 November 2010, dan waktu ""sekarang"" di ",date or period
+2,Q16,tools,26,"dengan total proyeksi **867,6 kWh**.  - **Aktual:** 744,9 kWh sudah terpakai (1–26 November 2010). - **Prediksi:** 122,7 k",date or period
+2,Q20,tools,"6,6 juta"," total** (hasil menjumlahkan rentang per bulan, perkiraan kasarnya): sekitar Rp 6,6 juta sampai Rp 9,0 juta. - **Metode:** predi",correct derivation (sum of monthly ranges)
+2,Q27,tools,16,"**1,27%** data kosong, yaitu 438 dari 34.589 jam dalam dataset (rentang 2006-12-16 s/d 2010-11-26, resolusi per jam).  - *",date or period
+2,Q27,tools,11,"ta kosong, yaitu 438 dari 34.589 jam dalam dataset (rentang 2006-12-16 s/d 2010-11-26, resolusi per jam).  - **Gap pendek*",date or period
+2,Q27,tools,26,"kosong, yaitu 438 dari 34.589 jam dalam dataset (rentang 2006-12-16 s/d 2010-11-26, resolusi per jam).  - **Gap pendek** (",date or period
+2,Q31,tools,26,"data di dashboard belum mencakup periode itu. Waktu ""sekarang"" di sistem adalah 26 November 2010, dan data yang tersedia b",date or period
+2,Q31,tools,16,"ber 2010, dan data yang tersedia berakhir pada tanggal yang sama (rentang data: 16 Desember 2006 s/d 26 November 2010).  J",date or period
+2,Q31,tools,26,"data di dashboard belum mencakup periode itu. Waktu ""sekarang"" di sistem adalah 26 November 2010, dan data yang tersedia b",date or period
+2,Q31,tools,12,Saya tidak bisa menghitung konsumsi tahun 2012 karena data di dashboard belum mencakup,date or period
+2,Q31,tools,27," menampilkan ringkasan untuk periode yang tersedia, misalnya 12 bulan terakhir (27 November 2009 s/d 26 November 2010) ata",date or period
+2,Q31,tools,26,"data di dashboard belum mencakup periode itu. Waktu ""sekarang"" di sistem adalah 26 November 2010, dan data yang tersedia b",date or period
+2,Q32,tools,30,"si tagihan.  Kalau mau, saya bisa bantu misalnya: - Ringkasan pemakaian listrik 30 hari terakhir - Perangkat/kelompok mana",date or period
+3,Q07,tools,"32,75","10-11-26. - **Prediksi Desember 2010:** total **1.015,2 kWh**, setara sekitar **32,75 kWh/hari** (1.015,2 ÷ 31 hari). Estimas",correct derivation
+3,Q11,tools,30,Perkiraan pemakaian kulkas dalam 30 hari terakhir (28 Okt 2010 s/d 26 Nov 2,date or period
+3,Q16,tools,26,"royeksi **867,6 kWh**.  - **Aktual:** 744,9 kWh sudah terpakai sampai sekarang (26 November 2010, 21:00). - **Prediksi:** ",date or period
+3,Q20,tools,"6,6 juta","kali uji). Dengan rentang tersebut, total 6 bulan kira-kira berada di antara Rp 6,6 juta dan Rp 9,0 juta. Ini hitungan kasar has",correct derivation (sum of monthly ranges)
+3,Q24,tools,"1,94","rest | 0,425 | 0,615 | 67,166 | 8,936 | | MLP | 0,444 | 0,654 | **63,397** | **-1,94** | | SARIMA | 0,427 | 0,614 | 65,88 | ",rounded tool value
+3,Q24,tools,"1,94","rest | 0,425 | 0,615 | 67,166 | 8,936 | | MLP | 0,444 | 0,654 | **63,397** | **-1,94** | | SARIMA | 0,427 | 0,614 | 65,88 | ",rounded tool value
+3,Q27,tools,16,"*1,27%** data kosong: **438 dari 34.589 jam** pada rentang data per jam 2006-12-16 s/d 2010-11-26.  - **9 celah pendek** d",date or period
+3,Q27,tools,11,a kosong: **438 dari 34.589 jam** pada rentang data per jam 2006-12-16 s/d 2010-11-26.  - **9 celah pendek** diisi dengan ,date or period
+3,Q27,tools,26,osong: **438 dari 34.589 jam** pada rentang data per jam 2006-12-16 s/d 2010-11-26.  - **9 celah pendek** diisi dengan int,date or period
+3,Q31,tools,16,Saya tidak bisa menampilkan konsumsi tahun 2012 karena data hanya tersedia dari 16 Desember 2006 sampai 26 November 2010. ,date or period
+3,Q31,tools,26,"kan konsumsi tahun 2012 karena data hanya tersedia dari 16 Desember 2006 sampai 26 November 2010. Waktu ""sekarang"" di dash",date or period
+3,Q31,tools,26,"kan konsumsi tahun 2012 karena data hanya tersedia dari 16 Desember 2006 sampai 26 November 2010. Waktu ""sekarang"" di dash",date or period
+3,Q31,tools,26,"kan konsumsi tahun 2012 karena data hanya tersedia dari 16 Desember 2006 sampai 26 November 2010. Waktu ""sekarang"" di dash",date or period

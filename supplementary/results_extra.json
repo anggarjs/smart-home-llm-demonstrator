@@ -1,0 +1,38 @@
+{
+ "monthly_methods": {
+  "Same month last year": {
+   "mape_h1": 15.4,
+   "mape_h2": 15.3,
+   "mape_all": 15.4,
+   "mape_2month_total": 9.0,
+   "mae_kwh_month": 81.0,
+   "n_origins": 33
+  },
+  "Seasonal mean x level": {
+   "mape_h1": 16.1,
+   "mape_h2": 16.3,
+   "mape_all": 16.2,
+   "mape_2month_total": 11.4,
+   "mae_kwh_month": 88.0,
+   "n_origins": 33
+  },
+  "Daily gradient boosting": {
+   "mape_h1": 18.9,
+   "mape_h2": 19.6,
+   "mape_all": 19.2,
+   "mape_2month_total": 14.2,
+   "mae_kwh_month": 107.0,
+   "n_origins": 33
+  }
+ },
+ "extra": {
+  "hours_total": 34589,
+  "monthly_mean_kwh": 788.0,
+  "daily_mean_kwh": 26.13,
+  "dec_aug_ratio": null,
+  "bt_app": {
+   "mape_bulanan": 15.146479945100017,
+   "jumlah_uji": 67
+  }
+ }
+}

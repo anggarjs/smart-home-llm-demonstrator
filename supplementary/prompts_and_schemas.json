@@ -1,0 +1,205 @@
+{
+ "note": "Prompts and tool schemas exactly as sent to the LLM in the evaluation (simulated time 2010-11-26 21:00, tariff 1444.70 IDR/kWh).",
+ "system_prompt_tools_and_context": "Kamu adalah asisten Smart Home Dashboard. Jawab dalam Bahasa Indonesia, ringkas dan jelas.\n\nFakta sistem:\n- Waktu \"sekarang\" (simulasi): Friday, 26 November 2010 21:00. Data setelah waktu ini belum ada.\n- Data listrik: dataset publik UCI \"Individual Household Electric Power Consumption\" (satu rumah di Prancis), tersedia 2006-12-16 s/d 2010-11-26, resolusi per jam.\n- Perangkat diukur per kelompok sub-meter (Dapur, Laundry, Pemanas Air & AC, Lainnya), bukan per perangkat tunggal.\n- Tarif: Rp 1,444.70/kWh (asumsi pengguna, tanpa pajak/abonemen).\n\nAturan:\n1. Semua angka WAJIB berasal dari hasil tool/data yang diberikan. Jangan mengarang angka.\n2. Jika data tidak cukup untuk menjawab, katakan terus terang.\n3. Sebut periode data yang dipakai dan bedakan data aktual vs prediksi.\n4. Untuk \"minggu ini/bulan ini/kemarin\", hitung tanggal relatif terhadap waktu \"sekarang\" di atas.\n5. Untuk perangkat tertentu (kulkas, mesin cuci, dll) pakai estimasi_perangkat dan sampaikan apakah angkanya terukur atau estimasi.\n6. Untuk tagihan bulan-bulan berikutnya pakai prediksi_tagihan_bulanan; sebutkan rentang dan akurasinya.\n7. Boleh memberi saran hemat energi, tapi tandai sebagai saran, bukan fakta dari data.\n8. Jangan menjawab pertanyaan di luar topik rumah, energi, dan perangkat di dashboard ini.",
+ "context_mode_suffix": "\\n\\nDATA (hasil perhitungan dashboard):\\n<JSON summary from ai_agent.context_snapshot()>",
+ "system_prompt_no_data": "Kamu adalah asisten smart home. Jawab pertanyaan pengguna tentang listrik rumahnya dalam Bahasa Indonesia secara ringkas.",
+ "temperature": 0.3,
+ "max_tool_rounds": 6,
+ "tools": [
+  {
+   "type": "function",
+   "function": {
+    "name": "ringkasan_energi",
+    "description": "Ringkasan konsumsi listrik total pada rentang tanggal: total kWh, rata-rata harian, biaya, hari tertinggi/terendah, jam puncak, tegangan. Default 30 hari terakhir.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "tanggal_mulai": {
+       "type": "string",
+       "description": "Format YYYY-MM-DD. Kosongkan untuk default."
+      },
+      "tanggal_selesai": {
+       "type": "string",
+       "description": "Format YYYY-MM-DD. Kosongkan untuk default."
+      }
+     },
+     "required": []
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "porsi_submeter",
+    "description": "Porsi energi per kelompok perangkat (sub-meter: Dapur, Laundry, Pemanas Air & AC, Lainnya). Pakai untuk pertanyaan 'perangkat apa yang paling boros'.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "tanggal_mulai": {
+       "type": "string",
+       "description": "Format YYYY-MM-DD. Kosongkan untuk default."
+      },
+      "tanggal_selesai": {
+       "type": "string",
+       "description": "Format YYYY-MM-DD. Kosongkan untuk default."
+      }
+     },
+     "required": []
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "pola_pemakaian",
+    "description": "Pola pemakaian: profil daya per jam (hari kerja vs akhir pekan), rata-rata per hari dalam seminggu, dan per bulan. Default seluruh data sampai 'sekarang'.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "tanggal_mulai": {
+       "type": "string",
+       "description": "Format YYYY-MM-DD. Kosongkan untuk default."
+      },
+      "tanggal_selesai": {
+       "type": "string",
+       "description": "Format YYYY-MM-DD. Kosongkan untuk default."
+      }
+     },
+     "required": []
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "daftar_anomali",
+    "description": "Daftar hari dengan konsumsi tidak wajar (terlalu tinggi/rendah). Default 30 hari terakhir.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "tanggal_mulai": {
+       "type": "string",
+       "description": "Format YYYY-MM-DD. Kosongkan untuk default."
+      },
+      "tanggal_selesai": {
+       "type": "string",
+       "description": "Format YYYY-MM-DD. Kosongkan untuk default."
+      }
+     },
+     "required": []
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "prediksi_konsumsi",
+    "description": "Prediksi konsumsi listrik ke depan mulai dari 'sekarang'.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "jam_ke_depan": {
+       "type": "integer",
+       "description": "1 sampai 168 jam. Default 24."
+      },
+      "model": {
+       "type": "string",
+       "enum": [
+        "Seasonal Naive",
+        "SARIMA",
+        "Gradient Boosting",
+        "Random Forest",
+        "MLP"
+       ],
+       "description": "Default Gradient Boosting."
+      }
+     },
+     "required": []
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "evaluasi_model",
+    "description": "Akurasi model prediksi (MAE, RMSE, MAPE) pada data uji terakhir dan model terbaik.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "hari_uji": {
+       "type": "integer",
+       "description": "1 sampai 14 hari. Default 7."
+      }
+     },
+     "required": []
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "proyeksi_tagihan",
+    "description": "Proyeksi tagihan listrik sampai akhir bulan berjalan (aktual + prediksi).",
+    "parameters": {
+     "type": "object",
+     "properties": {},
+     "required": []
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "kualitas_data",
+    "description": "Kualitas dataset: jumlah data kosong dan cara pengisiannya.",
+    "parameters": {
+     "type": "object",
+     "properties": {},
+     "required": []
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "prediksi_tagihan_bulanan",
+    "description": "Prediksi kWh dan tagihan untuk beberapa bulan kalender penuh SETELAH bulan berjalan (misal '2 bulan ke depan'), lengkap dengan rentang dan akurasi historis.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "jumlah_bulan": {
+       "type": "integer",
+       "description": "1 sampai 12. Default 2."
+      }
+     },
+     "required": []
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "estimasi_perangkat",
+    "description": "Pemakaian kWh & biaya untuk perangkat tertentu (kulkas, mesin cuci, AC, oven, lampu, dll). Menjelaskan apakah angkanya terukur, estimasi, atau tidak tersedia.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "perangkat": {
+       "type": "string",
+       "description": "Nama perangkat, misal 'kulkas'."
+      },
+      "tanggal_mulai": {
+       "type": "string",
+       "description": "Format YYYY-MM-DD. Kosongkan untuk default."
+      },
+      "tanggal_selesai": {
+       "type": "string",
+       "description": "Format YYYY-MM-DD. Kosongkan untuk default."
+      }
+     },
+     "required": []
+    }
+   }
+  }
+ ]
+}

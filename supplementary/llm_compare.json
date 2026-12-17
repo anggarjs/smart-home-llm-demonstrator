@@ -1,0 +1,70 @@
+{
+ "between_tools": {
+  "n": 112,
+  "ds_only": 5,
+  "claude_only": 3,
+  "p": 0.7265625,
+  "ds_correct": 108,
+  "cl_correct": 106
+ },
+ "between_context": {
+  "n": 112,
+  "ds_only": 0,
+  "claude_only": 3,
+  "p": 0.25,
+  "ds_correct": 67,
+  "cl_correct": 70
+ },
+ "between_no_data": {
+  "n": 112,
+  "ds_only": 0,
+  "claude_only": 5,
+  "p": 0.0625,
+  "ds_correct": 6,
+  "cl_correct": 11
+ },
+ "claude_tools_vs_context": [
+  [
+   9,
+   0,
+   0.00390625
+  ],
+  [
+   11,
+   1,
+   0.00634765625
+  ],
+  [
+   10,
+   1,
+   0.01171875
+  ],
+  [
+   9,
+   1,
+   0.021484375
+  ]
+ ],
+ "claude_tools_vs_no_data": [
+  [
+   23,
+   0,
+   2.384185791015625e-07
+  ],
+  [
+   24,
+   0,
+   1.1920928955078125e-07
+  ],
+  [
+   25,
+   0,
+   5.960464477539063e-08
+  ],
+  [
+   23,
+   0,
+   2.384185791015625e-07
+  ]
+ ]
+}

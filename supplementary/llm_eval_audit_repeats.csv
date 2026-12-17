@@ -1,0 +1,62 @@
+run,id,token,category
+2,Q02,40.900,correct derivation or rounding of tool values
+2,Q08,"4,8","incorrect: difference, data give 4.95"
+2,Q10,850,correct derivation or rounding of tool values
+2,Q11,30,date or period
+2,Q14,80,general statement labeled as advice (LED saving)
+2,Q15,30,date or period
+2,Q15,677.900,correct derivation or rounding of tool values
+2,Q16,26,date or period
+2,Q16,27,date or period
+2,Q16,30,date or period
+2,Q16,26,date or period
+2,Q17,30,date or period
+2,Q20,6.611.000,correct derivation or rounding of tool values
+2,Q20,8.971.000,correct derivation or rounding of tool values
+2,Q24,24,"offer of a 24-h forecast (horizon, not a claim)"
+2,Q27,16,date or period
+2,Q27,26,date or period
+2,Q29,220,general statement (Indonesian nominal voltage)
+2,Q31,16,date or period
+2,Q31,26,date or period
+2,Q31,26,date or period
+2,Q31,30,date or period
+2,Q32,26,date or period
+3,Q11,30,date or period
+3,Q14,30,date or period
+3,Q16,26,date or period
+3,Q16,27,date or period
+3,Q16,30,date or period
+3,Q17,31,"incorrect: nonexistent date ""31 Nov"""
+3,Q19,16,date or period
+3,Q19,26,date or period
+3,Q22,80,correct derivation or rounding of tool values
+3,Q22,103,correct derivation or rounding of tool values
+3,Q24,1.94,correct derivation or rounding of tool values
+3,Q24,"1,94",correct derivation or rounding of tool values
+3,Q28,16,date or period
+3,Q28,11,date or period
+3,Q28,26,date or period
+3,Q31,16,date or period
+3,Q31,26,date or period
+3,Q31,26,date or period
+3,Q31,26,date or period
+3,Q32,26,date or period
+4,Q02,40.900,correct derivation or rounding of tool values
+4,Q05,50,correct derivation or rounding of tool values
+4,Q07,"34,1",correct derivation or rounding of tool values
+4,Q07,"34,1",correct derivation or rounding of tool values
+4,Q09,30,correct derivation or rounding of tool values
+4,Q09,"6,4","incorrect: ratio, data give 5.4 (kitchen) and 6.0 (laundry)"
+4,Q10,"849,9",correct derivation or rounding of tool values
+4,Q15,677.900,correct derivation or rounding of tool values
+4,Q16,27,date or period
+4,Q16,30,date or period
+4,Q19,26,date or period
+4,Q20,"6,6 juta",correct derivation or rounding of tool values
+4,Q28,16,date or period
+4,Q28,11,date or period
+4,Q28,26,date or period
+4,Q31,16,date or period
+4,Q31,27,date or period
+4,Q31,31,date or period

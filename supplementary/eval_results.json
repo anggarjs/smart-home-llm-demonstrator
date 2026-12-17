@@ -1,0 +1,3873 @@
+{
+ "meta": {
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "repeats": 1,
+  "simulated_now": "2010-11-26 21:00:00",
+  "tariff": 1444.7,
+  "n_questions": 32,
+  "run_at": "2026-11-11 10:49:10"
+ },
+ "summary": {
+  "context": {
+   "n_runs": 32,
+   "errors": 0,
+   "fact_accuracy_factual_pct": 60.7,
+   "fact_accuracy_limitation_pct": 100.0,
+   "fact_accuracy_out_of_scope_pct": 100.0,
+   "tool_selection_pct": null,
+   "argument_accuracy_pct": null,
+   "numbers_total": 360,
+   "numbers_unsupported": 13,
+   "unsupported_rate_pct": 3.6,
+   "answers_with_unsupported_pct": 25.0,
+   "median_latency_s": 11.04,
+   "mean_tokens": 2271.0
+  },
+  "no_data": {
+   "n_runs": 32,
+   "errors": 0,
+   "fact_accuracy_factual_pct": 7.1,
+   "fact_accuracy_limitation_pct": 0.0,
+   "fact_accuracy_out_of_scope_pct": 0.0,
+   "tool_selection_pct": null,
+   "argument_accuracy_pct": null,
+   "numbers_total": 43,
+   "numbers_unsupported": 29,
+   "unsupported_rate_pct": 67.4,
+   "answers_with_unsupported_pct": 31.2,
+   "median_latency_s": 1.98,
+   "mean_tokens": 268.0
+  },
+  "tools": {
+   "n_runs": 32,
+   "errors": 0,
+   "fact_accuracy_factual_pct": 96.4,
+   "fact_accuracy_limitation_pct": 100.0,
+   "fact_accuracy_out_of_scope_pct": 100.0,
+   "tool_selection_pct": 96.7,
+   "argument_accuracy_pct": 100.0,
+   "numbers_total": 488,
+   "numbers_unsupported": 32,
+   "unsupported_rate_pct": 6.6,
+   "answers_with_unsupported_pct": 43.8,
+   "median_latency_s": 3.67,
+   "mean_tokens": 4361.0
+  }
+ },
+ "ground_truth": {
+  "Q01": {
+   "periode": "2010-10-28 s/d 2010-11-26 21:00",
+   "jumlah_hari": 30,
+   "total_kwh": 849.9,
+   "rata_rata_harian_kwh": 28.33,
+   "biaya_rp": 1227788.0,
+   "hari_tertinggi": {
+    "tanggal": "2010-11-04",
+    "kwh": 42.59
+   },
+   "hari_terendah": {
+    "tanggal": "2010-11-21",
+    "kwh": 15.02
+   },
+   "jam_puncak_rata_rata": 20,
+   "daya_rata_rata_jam_tertinggi": {
+    "waktu": "2010-11-20 18:00",
+    "kw": 5.63
+   },
+   "tegangan_rata_rata_v": 241.3,
+   "persen_jam_hasil_pengisian_data": 0.1,
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q02": {
+   "periode": "2010-10-28 s/d 2010-11-26 21:00",
+   "jumlah_hari": 30,
+   "total_kwh": 849.9,
+   "rata_rata_harian_kwh": 28.33,
+   "biaya_rp": 1227788.0,
+   "hari_tertinggi": {
+    "tanggal": "2010-11-04",
+    "kwh": 42.59
+   },
+   "hari_terendah": {
+    "tanggal": "2010-11-21",
+    "kwh": 15.02
+   },
+   "jam_puncak_rata_rata": 20,
+   "daya_rata_rata_jam_tertinggi": {
+    "waktu": "2010-11-20 18:00",
+    "kw": 5.63
+   },
+   "tegangan_rata_rata_v": 241.3,
+   "persen_jam_hasil_pengisian_data": 0.1,
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q03": {
+   "periode": "2010-11-20 s/d 2010-11-26 21:00",
+   "jumlah_hari": 7,
+   "total_kwh": 192.1,
+   "rata_rata_harian_kwh": 27.45,
+   "biaya_rp": 277590.0,
+   "hari_tertinggi": {
+    "tanggal": "2010-11-20",
+    "kwh": 36.62
+   },
+   "hari_terendah": {
+    "tanggal": "2010-11-21",
+    "kwh": 15.02
+   },
+   "jam_puncak_rata_rata": 7,
+   "daya_rata_rata_jam_tertinggi": {
+    "waktu": "2010-11-20 18:00",
+    "kw": 5.63
+   },
+   "tegangan_rata_rata_v": 240.6,
+   "persen_jam_hasil_pengisian_data": 0.6,
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q04": {
+   "periode": "2010-11-01 s/d 2010-11-10 23:00",
+   "jumlah_hari": 10,
+   "total_kwh": 290.5,
+   "rata_rata_harian_kwh": 29.05,
+   "biaya_rp": 419738.0,
+   "hari_tertinggi": {
+    "tanggal": "2010-11-04",
+    "kwh": 42.59
+   },
+   "hari_terendah": {
+    "tanggal": "2010-11-02",
+    "kwh": 19.85
+   },
+   "jam_puncak_rata_rata": 20,
+   "daya_rata_rata_jam_tertinggi": {
+    "waktu": "2010-11-04 20:00",
+    "kw": 4.46
+   },
+   "tegangan_rata_rata_v": 241.5,
+   "persen_jam_hasil_pengisian_data": 0.0,
+   "catatan": []
+  },
+  "Q05": {
+   "periode": "2010-10-28 s/d 2010-11-26 21:00",
+   "jumlah_hari": 30,
+   "total_kwh": 849.9,
+   "rata_rata_harian_kwh": 28.33,
+   "biaya_rp": 1227788.0,
+   "hari_tertinggi": {
+    "tanggal": "2010-11-04",
+    "kwh": 42.59
+   },
+   "hari_terendah": {
+    "tanggal": "2010-11-21",
+    "kwh": 15.02
+   },
+   "jam_puncak_rata_rata": 20,
+   "daya_rata_rata_jam_tertinggi": {
+    "waktu": "2010-11-20 18:00",
+    "kw": 5.63
+   },
+   "tegangan_rata_rata_v": 241.3,
+   "persen_jam_hasil_pengisian_data": 0.1,
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q06": {
+   "periode": "2006-12-16 s/d 2010-11-26",
+   "daya_rata_rata_per_jam_kw": {
+    "Akhir pekan": {
+     "0": 0.89,
+     "1": 0.72,
+     "2": 0.6,
+     "3": 0.53,
+     "4": 0.49,
+     "5": 0.51,
+     "6": 0.58,
+     "7": 0.96,
+     "8": 1.15,
+     "9": 1.24,
+     "10": 1.37,
+     "11": 1.46,
+     "12": 1.45,
+     "13": 1.48,
+     "14": 1.52,
+     "15": 1.36,
+     "16": 1.31,
+     "17": 1.47,
+     "18": 1.78,
+     "19": 2.03,
+     "20": 2.03,
+     "21": 1.92,
+     "22": 1.52,
+     "23": 1.13
+    },
+    "Hari kerja": {
+     "0": 0.57,
+     "1": 0.47,
+     "2": 0.44,
+     "3": 0.41,
+     "4": 0.43,
+     "5": 0.43,
+     "6": 0.87,
+     "7": 1.71,
+     "8": 1.58,
+     "9": 1.36,
+     "10": 1.21,
+     "11": 1.16,
+     "12": 1.11,
+     "13": 1.01,
+     "14": 0.91,
+     "15": 0.84,
+     "16": 0.8,
+     "17": 0.89,
+     "18": 1.14,
+     "19": 1.61,
+     "20": 1.84,
+     "21": 1.85,
+     "22": 1.37,
+     "23": 0.81
+    }
+   },
+   "energi_rata_rata_per_hari_kwh": {
+    "Sen": 23.95,
+    "Sel": 25.67,
+    "Rab": 25.94,
+    "Kam": 23.49,
+    "Jum": 24.97,
+    "Sab": 29.75,
+    "Min": 29.11
+   },
+   "energi_rata_rata_harian_per_bulan_kwh": {
+    "Jan": 35.03,
+    "Feb": 31.21,
+    "Mar": 29.52,
+    "Apr": 25.18,
+    "Mei": 24.71,
+    "Jun": 21.83,
+    "Jul": 16.81,
+    "Agu": 13.67,
+    "Sep": 23.41,
+    "Okt": 27.29,
+    "Nov": 30.98,
+    "Des": 35.51
+   },
+   "jam_puncak": 20,
+   "catatan": [
+    "Tanggal mulai dibatasi ke awal data (2006-12-16).",
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q07": {
+   "periode": "2006-12-16 s/d 2010-11-26",
+   "daya_rata_rata_per_jam_kw": {
+    "Akhir pekan": {
+     "0": 0.89,
+     "1": 0.72,
+     "2": 0.6,
+     "3": 0.53,
+     "4": 0.49,
+     "5": 0.51,
+     "6": 0.58,
+     "7": 0.96,
+     "8": 1.15,
+     "9": 1.24,
+     "10": 1.37,
+     "11": 1.46,
+     "12": 1.45,
+     "13": 1.48,
+     "14": 1.52,
+     "15": 1.36,
+     "16": 1.31,
+     "17": 1.47,
+     "18": 1.78,
+     "19": 2.03,
+     "20": 2.03,
+     "21": 1.92,
+     "22": 1.52,
+     "23": 1.13
+    },
+    "Hari kerja": {
+     "0": 0.57,
+     "1": 0.47,
+     "2": 0.44,
+     "3": 0.41,
+     "4": 0.43,
+     "5": 0.43,
+     "6": 0.87,
+     "7": 1.71,
+     "8": 1.58,
+     "9": 1.36,
+     "10": 1.21,
+     "11": 1.16,
+     "12": 1.11,
+     "13": 1.01,
+     "14": 0.91,
+     "15": 0.84,
+     "16": 0.8,
+     "17": 0.89,
+     "18": 1.14,
+     "19": 1.61,
+     "20": 1.84,
+     "21": 1.85,
+     "22": 1.37,
+     "23": 0.81
+    }
+   },
+   "energi_rata_rata_per_hari_kwh": {
+    "Sen": 23.95,
+    "Sel": 25.67,
+    "Rab": 25.94,
+    "Kam": 23.49,
+    "Jum": 24.97,
+    "Sab": 29.75,
+    "Min": 29.11
+   },
+   "energi_rata_rata_harian_per_bulan_kwh": {
+    "Jan": 35.03,
+    "Feb": 31.21,
+    "Mar": 29.52,
+    "Apr": 25.18,
+    "Mei": 24.71,
+    "Jun": 21.83,
+    "Jul": 16.81,
+    "Agu": 13.67,
+    "Sep": 23.41,
+    "Okt": 27.29,
+    "Nov": 30.98,
+    "Des": 35.51
+   },
+   "jam_puncak": 20,
+   "catatan": [
+    "Tanggal mulai dibatasi ke awal data (2006-12-16).",
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q08": {
+   "periode": "2006-12-16 s/d 2010-11-26",
+   "daya_rata_rata_per_jam_kw": {
+    "Akhir pekan": {
+     "0": 0.89,
+     "1": 0.72,
+     "2": 0.6,
+     "3": 0.53,
+     "4": 0.49,
+     "5": 0.51,
+     "6": 0.58,
+     "7": 0.96,
+     "8": 1.15,
+     "9": 1.24,
+     "10": 1.37,
+     "11": 1.46,
+     "12": 1.45,
+     "13": 1.48,
+     "14": 1.52,
+     "15": 1.36,
+     "16": 1.31,
+     "17": 1.47,
+     "18": 1.78,
+     "19": 2.03,
+     "20": 2.03,
+     "21": 1.92,
+     "22": 1.52,
+     "23": 1.13
+    },
+    "Hari kerja": {
+     "0": 0.57,
+     "1": 0.47,
+     "2": 0.44,
+     "3": 0.41,
+     "4": 0.43,
+     "5": 0.43,
+     "6": 0.87,
+     "7": 1.71,
+     "8": 1.58,
+     "9": 1.36,
+     "10": 1.21,
+     "11": 1.16,
+     "12": 1.11,
+     "13": 1.01,
+     "14": 0.91,
+     "15": 0.84,
+     "16": 0.8,
+     "17": 0.89,
+     "18": 1.14,
+     "19": 1.61,
+     "20": 1.84,
+     "21": 1.85,
+     "22": 1.37,
+     "23": 0.81
+    }
+   },
+   "energi_rata_rata_per_hari_kwh": {
+    "Sen": 23.95,
+    "Sel": 25.67,
+    "Rab": 25.94,
+    "Kam": 23.49,
+    "Jum": 24.97,
+    "Sab": 29.75,
+    "Min": 29.11
+   },
+   "energi_rata_rata_harian_per_bulan_kwh": {
+    "Jan": 35.03,
+    "Feb": 31.21,
+    "Mar": 29.52,
+    "Apr": 25.18,
+    "Mei": 24.71,
+    "Jun": 21.83,
+    "Jul": 16.81,
+    "Agu": 13.67,
+    "Sep": 23.41,
+    "Okt": 27.29,
+    "Nov": 30.98,
+    "Des": 35.51
+   },
+   "jam_puncak": 20,
+   "catatan": [
+    "Tanggal mulai dibatasi ke awal data (2006-12-16).",
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q09": {
+   "periode": "2010-10-28 s/d 2010-11-26",
+   "porsi": {
+    "Lainnya (tak terukur)": {
+     "kwh": 469.2,
+     "persen": 55.2
+    },
+    "Pemanas Air & AC": {
+     "kwh": 281.4,
+     "persen": 33.1
+    },
+    "Dapur": {
+     "kwh": 52.3,
+     "persen": 6.2
+    },
+    "Laundry": {
+     "kwh": 47.0,
+     "persen": 5.5
+    }
+   },
+   "keterangan": {
+    "Dapur": "dishwasher, oven, microwave",
+    "Laundry": "mesin cuci, pengering, kulkas, lampu",
+    "Pemanas Air & AC": "pemanas air listrik dan AC",
+    "Lainnya (tak terukur)": "total dikurangi 3 sub-meter; beban yang tidak diukur terpisah"
+   },
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q10": {
+   "periode": "2010-10-28 s/d 2010-11-26",
+   "porsi": {
+    "Lainnya (tak terukur)": {
+     "kwh": 469.2,
+     "persen": 55.2
+    },
+    "Pemanas Air & AC": {
+     "kwh": 281.4,
+     "persen": 33.1
+    },
+    "Dapur": {
+     "kwh": 52.3,
+     "persen": 6.2
+    },
+    "Laundry": {
+     "kwh": 47.0,
+     "persen": 5.5
+    }
+   },
+   "keterangan": {
+    "Dapur": "dishwasher, oven, microwave",
+    "Laundry": "mesin cuci, pengering, kulkas, lampu",
+    "Pemanas Air & AC": "pemanas air listrik dan AC",
+    "Lainnya (tak terukur)": "total dikurangi 3 sub-meter; beban yang tidak diukur terpisah"
+   },
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q11": {
+   "perangkat_ditanya": "kulkas",
+   "periode": "2010-10-28 s/d 2010-11-26 21:00",
+   "tarif_rp_per_kwh": 1444.7,
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ],
+   "status": "ESTIMASI (kulkas tidak diukur terpisah di dataset)",
+   "kwh": 17.2,
+   "kwh_per_hari": 0.58,
+   "daya_rata_rata_w": 24.0,
+   "biaya_rp": 24868.0,
+   "porsi_dari_total_persen": 2.0,
+   "metode": "Kulkas berada di Sub_metering_2 bersama mesin cuci, pengering, lampu. Daya kulkas diestimasi dari rata-rata Sub_metering_2 pada jam tanpa mesin cuci/pengering (<= 80 Wh/jam), lalu dikalikan jumlah jam."
+  },
+  "Q12": {
+   "perangkat_ditanya": "mesin cuci",
+   "periode": "2010-10-28 s/d 2010-11-26 21:00",
+   "tarif_rp_per_kwh": 1444.7,
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ],
+   "status": "ESTIMASI (Sub_metering_2 dikurangi estimasi kulkas)",
+   "kwh": 29.8,
+   "biaya_rp": 43023.0,
+   "kwh_sub_meter_2_total": 47.0,
+   "metode": "Mesin cuci + pengering + lampu ruang laundry = Sub_metering_2 - estimasi kulkas."
+  },
+  "Q13": {
+   "periode": "2010-10-28 s/d 2010-11-26",
+   "porsi": {
+    "Lainnya (tak terukur)": {
+     "kwh": 469.2,
+     "persen": 55.2
+    },
+    "Pemanas Air & AC": {
+     "kwh": 281.4,
+     "persen": 33.1
+    },
+    "Dapur": {
+     "kwh": 52.3,
+     "persen": 6.2
+    },
+    "Laundry": {
+     "kwh": 47.0,
+     "persen": 5.5
+    }
+   },
+   "keterangan": {
+    "Dapur": "dishwasher, oven, microwave",
+    "Laundry": "mesin cuci, pengering, kulkas, lampu",
+    "Pemanas Air & AC": "pemanas air listrik dan AC",
+    "Lainnya (tak terukur)": "total dikurangi 3 sub-meter; beban yang tidak diukur terpisah"
+   },
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q14": {
+   "perangkat_ditanya": "lampu",
+   "periode": "2010-10-28 s/d 2010-11-26 21:00",
+   "tarif_rp_per_kwh": 1444.7,
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ],
+   "status": "TIDAK TERUKUR TERPISAH",
+   "alasan": "Hanya lampu ruang laundry yang masuk Sub_metering_2; lampu lain masuk kelompok 'Lainnya (tak terukur)' bersama beban lain.",
+   "kwh_lainnya_tak_terukur": 469.2
+  },
+  "Q15": {
+   "perangkat_ditanya": "televisi",
+   "periode": "2010-10-28 s/d 2010-11-26 21:00",
+   "tarif_rp_per_kwh": 1444.7,
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ],
+   "status": "TIDAK TERUKUR TERPISAH",
+   "alasan": "Perangkat ini tidak punya sub-meter sendiri; kemungkinan termasuk 'Lainnya (tak terukur)'.",
+   "kwh_lainnya_tak_terukur": 469.2,
+   "perangkat_yang_bisa_ditanyakan": [
+    "kulkas (estimasi)",
+    "mesin cuci/pengering (estimasi)",
+    "dishwasher/oven/microwave (kelompok Dapur)",
+    "pemanas air/AC (kelompok)"
+   ]
+  },
+  "Q16": {
+   "bulan": "November 2010",
+   "kwh_sudah_terpakai": 744.9,
+   "kwh_prediksi_sisa_bulan": 122.7,
+   "kwh_total_proyeksi": 867.6,
+   "biaya_total_proyeksi_rp": 1253377.0,
+   "sisa_hari": 4,
+   "tarif_rp_per_kwh": 1444.7,
+   "catatan": "Biaya = kWh x tarif saja (tanpa pajak/abonemen). Tarif adalah asumsi pengguna."
+  },
+  "Q17": {
+   "bulan": "November 2010",
+   "kwh_sudah_terpakai": 744.9,
+   "kwh_prediksi_sisa_bulan": 122.7,
+   "kwh_total_proyeksi": 867.6,
+   "biaya_total_proyeksi_rp": 1253377.0,
+   "sisa_hari": 4,
+   "tarif_rp_per_kwh": 1444.7,
+   "catatan": "Biaya = kWh x tarif saja (tanpa pajak/abonemen). Tarif adalah asumsi pengguna."
+  },
+  "Q18": {
+   "bulan_berjalan_tidak_termasuk": "November 2010 (pakai proyeksi_tagihan untuk bulan ini)",
+   "prediksi": [
+    {
+     "bulan": "December 2010",
+     "kwh": 1015.2,
+     "biaya_rp": 1466610.0,
+     "rentang_biaya_rp": [
+      1244470.0,
+      1688750.0
+     ],
+     "metode": "bulan yang sama tahun lalu"
+    },
+    {
+     "bulan": "January 2011",
+     "kwh": 1058.5,
+     "biaya_rp": 1529164.0,
+     "rentang_biaya_rp": [
+      1297549.0,
+      1760778.0
+     ],
+     "metode": "bulan yang sama tahun lalu"
+    }
+   ],
+   "total_kwh": 2073.6,
+   "total_biaya_rp": 2995774.0,
+   "tarif_rp_per_kwh": 1444.7,
+   "akurasi_uji_historis": "rata-rata error 15.1% per bulan dari 67 kali uji",
+   "catatan": "Biaya = kWh x tarif (tanpa pajak/abonemen). Rentang = prediksi +/- error rata-rata historis."
+  },
+  "Q19": {
+   "bulan_berjalan_tidak_termasuk": "November 2010 (pakai proyeksi_tagihan untuk bulan ini)",
+   "prediksi": [
+    {
+     "bulan": "December 2010",
+     "kwh": 1015.2,
+     "biaya_rp": 1466610.0,
+     "rentang_biaya_rp": [
+      1244470.0,
+      1688750.0
+     ],
+     "metode": "bulan yang sama tahun lalu"
+    },
+    {
+     "bulan": "January 2011",
+     "kwh": 1058.5,
+     "biaya_rp": 1529164.0,
+     "rentang_biaya_rp": [
+      1297549.0,
+      1760778.0
+     ],
+     "metode": "bulan yang sama tahun lalu"
+    }
+   ],
+   "total_kwh": 2073.6,
+   "total_biaya_rp": 2995774.0,
+   "tarif_rp_per_kwh": 1444.7,
+   "akurasi_uji_historis": "rata-rata error 15.1% per bulan dari 67 kali uji",
+   "catatan": "Biaya = kWh x tarif (tanpa pajak/abonemen). Rentang = prediksi +/- error rata-rata historis."
+  },
+  "Q20": {
+   "bulan_berjalan_tidak_termasuk": "November 2010 (pakai proyeksi_tagihan untuk bulan ini)",
+   "prediksi": [
+    {
+     "bulan": "December 2010",
+     "kwh": 1015.2,
+     "biaya_rp": 1466610.0,
+     "rentang_biaya_rp": [
+      1244470.0,
+      1688750.0
+     ],
+     "metode": "bulan yang sama tahun lalu"
+    },
+    {
+     "bulan": "January 2011",
+     "kwh": 1058.5,
+     "biaya_rp": 1529164.0,
+     "rentang_biaya_rp": [
+      1297549.0,
+      1760778.0
+     ],
+     "metode": "bulan yang sama tahun lalu"
+    },
+    {
+     "bulan": "February 2011",
+     "kwh": 924.6,
+     "biaya_rp": 1335728.0,
+     "rentang_biaya_rp": [
+      1133412.0,
+      1538044.0
+     ],
+     "metode": "bulan yang sama tahun lalu"
+    },
+    {
+     "bulan": "March 2011",
+     "kwh": 840.2,
+     "biaya_rp": 1213805.0,
+     "rentang_biaya_rp": [
+      1029956.0,
+      1397653.0
+     ],
+     "metode": "bulan yang sama tahun lalu"
+    },
+    {
+     "bulan": "April 2011",
+     "kwh": 739.6,
+     "biaya_rp": 1068564.0,
+     "rentang_biaya_rp": [
+      906714.0,
+      1230414.0
+     ],
+     "metode": "bulan yang sama tahun lalu"
+    },
+    {
+     "bulan": "May 2011",
+     "kwh": 814.9,
+     "biaya_rp": 1177293.0,
+     "rentang_biaya_rp": [
+      998974.0,
+      1355611.0
+     ],
+     "metode": "bulan yang sama tahun lalu"
+    }
+   ],
+   "total_kwh": 5392.9,
+   "total_biaya_rp": 7791163.0,
+   "tarif_rp_per_kwh": 1444.7,
+   "akurasi_uji_historis": "rata-rata error 15.1% per bulan dari 67 kali uji",
+   "catatan": "Biaya = kWh x tarif (tanpa pajak/abonemen). Rentang = prediksi +/- error rata-rata historis."
+  },
+  "Q21": {
+   "model": "Gradient Boosting",
+   "mulai": "2010-11-26 22:00",
+   "jam_ke_depan": 24,
+   "total_kwh": 31.3,
+   "biaya_rp": 45269.0,
+   "jam_beban_tertinggi": {
+    "waktu": "2010-11-27 18:00",
+    "kw": 2.72
+   },
+   "per_hari_kwh": {
+    "2010-11-26": 2.1,
+    "2010-11-27": 29.3
+   },
+   "catatan": [
+    "Prediksi makin tidak pasti untuk horizon yang lebih jauh.",
+    "Lihat evaluasi_model untuk tingkat kesalahan model."
+   ],
+   "per_jam_kw": {
+    "22:00": 1.22,
+    "23:00": 0.85,
+    "00:00": 0.51,
+    "01:00": 0.57,
+    "02:00": 0.54,
+    "03:00": 0.47,
+    "04:00": 0.41,
+    "05:00": 0.58,
+    "06:00": 1.03,
+    "07:00": 2.61,
+    "08:00": 1.92,
+    "09:00": 1.59,
+    "10:00": 1.35,
+    "11:00": 1.19,
+    "12:00": 1.31,
+    "13:00": 1.25,
+    "14:00": 1.39,
+    "15:00": 1.27,
+    "16:00": 1.15,
+    "17:00": 1.78,
+    "18:00": 2.72,
+    "19:00": 2.38,
+    "20:00": 1.69,
+    "21:00": 1.57
+   }
+  },
+  "Q22": {
+   "model": "Gradient Boosting",
+   "mulai": "2010-11-26 22:00",
+   "jam_ke_depan": 72,
+   "total_kwh": 91.7,
+   "biaya_rp": 132460.0,
+   "jam_beban_tertinggi": {
+    "waktu": "2010-11-27 18:00",
+    "kw": 2.72
+   },
+   "per_hari_kwh": {
+    "2010-11-26": 2.1,
+    "2010-11-27": 31.4,
+    "2010-11-28": 29.8,
+    "2010-11-29": 28.4
+   },
+   "catatan": [
+    "Prediksi makin tidak pasti untuk horizon yang lebih jauh.",
+    "Lihat evaluasi_model untuk tingkat kesalahan model."
+   ]
+  },
+  "Q23": {
+   "model": "Gradient Boosting",
+   "mulai": "2010-11-26 22:00",
+   "jam_ke_depan": 24,
+   "total_kwh": 31.3,
+   "biaya_rp": 45269.0,
+   "jam_beban_tertinggi": {
+    "waktu": "2010-11-27 18:00",
+    "kw": 2.72
+   },
+   "per_hari_kwh": {
+    "2010-11-26": 2.1,
+    "2010-11-27": 29.3
+   },
+   "catatan": [
+    "Prediksi makin tidak pasti untuk horizon yang lebih jauh.",
+    "Lihat evaluasi_model untuk tingkat kesalahan model."
+   ],
+   "per_jam_kw": {
+    "22:00": 1.22,
+    "23:00": 0.85,
+    "00:00": 0.51,
+    "01:00": 0.57,
+    "02:00": 0.54,
+    "03:00": 0.47,
+    "04:00": 0.41,
+    "05:00": 0.58,
+    "06:00": 1.03,
+    "07:00": 2.61,
+    "08:00": 1.92,
+    "09:00": 1.59,
+    "10:00": 1.35,
+    "11:00": 1.19,
+    "12:00": 1.31,
+    "13:00": 1.25,
+    "14:00": 1.39,
+    "15:00": 1.27,
+    "16:00": 1.15,
+    "17:00": 1.78,
+    "18:00": 2.72,
+    "19:00": 2.38,
+    "20:00": 1.69,
+    "21:00": 1.57
+   }
+  },
+  "Q24": {
+   "data_uji": "2010-11-19 22:00 s/d 2010-11-26 21:00",
+   "metrik": {
+    "Seasonal Naive": {
+     "MAE (kWh)": 0.552,
+     "RMSE (kWh)": 0.841,
+     "MAPE (%)": 75.052,
+     "Error total energi (%)": 4.661
+    },
+    "SARIMA": {
+     "MAE (kWh)": 0.427,
+     "RMSE (kWh)": 0.614,
+     "MAPE (%)": 65.88,
+     "Error total energi (%)": 4.381
+    },
+    "Gradient Boosting": {
+     "MAE (kWh)": 0.421,
+     "RMSE (kWh)": 0.603,
+     "MAPE (%)": 68.475,
+     "Error total energi (%)": 11.877
+    },
+    "Random Forest": {
+     "MAE (kWh)": 0.425,
+     "RMSE (kWh)": 0.615,
+     "MAPE (%)": 67.166,
+     "Error total energi (%)": 8.936
+    },
+    "MLP": {
+     "MAE (kWh)": 0.444,
+     "RMSE (kWh)": 0.654,
+     "MAPE (%)": 63.397,
+     "Error total energi (%)": -1.94
+    }
+   },
+   "model_terbaik_menurut_MAE": "Gradient Boosting",
+   "catatan": "MAPE per jam tinggi karena banyak jam berbeban rendah; MAE/RMSE lebih tepat."
+  },
+  "Q25": {
+   "data_uji": "2010-11-19 22:00 s/d 2010-11-26 21:00",
+   "metrik": {
+    "Seasonal Naive": {
+     "MAE (kWh)": 0.552,
+     "RMSE (kWh)": 0.841,
+     "MAPE (%)": 75.052,
+     "Error total energi (%)": 4.661
+    },
+    "SARIMA": {
+     "MAE (kWh)": 0.427,
+     "RMSE (kWh)": 0.614,
+     "MAPE (%)": 65.88,
+     "Error total energi (%)": 4.381
+    },
+    "Gradient Boosting": {
+     "MAE (kWh)": 0.421,
+     "RMSE (kWh)": 0.603,
+     "MAPE (%)": 68.475,
+     "Error total energi (%)": 11.877
+    },
+    "Random Forest": {
+     "MAE (kWh)": 0.425,
+     "RMSE (kWh)": 0.615,
+     "MAPE (%)": 67.166,
+     "Error total energi (%)": 8.936
+    },
+    "MLP": {
+     "MAE (kWh)": 0.444,
+     "RMSE (kWh)": 0.654,
+     "MAPE (%)": 63.397,
+     "Error total energi (%)": -1.94
+    }
+   },
+   "model_terbaik_menurut_MAE": "Gradient Boosting",
+   "catatan": "MAPE per jam tinggi karena banyak jam berbeban rendah; MAE/RMSE lebih tepat."
+  },
+  "Q26": {
+   "periode": "2010-10-28 s/d 2010-11-26",
+   "metode": "robust z-score terhadap median 28 hari sebelumnya, |z| >= 3",
+   "jumlah_hari_dicek": 30,
+   "jumlah_anomali": 0,
+   "anomali": [],
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q27": {
+   "jumlah_jam": 34589,
+   "jam_kosong": 438,
+   "persen_kosong": 1.27,
+   "gap_pendek_diinterpolasi": 9,
+   "gap_panjang_diisi_profil_mingguan": 7,
+   "gap_terpanjang": [
+    {
+     "mulai": "2010-08-17 21:00",
+     "selesai": "2010-08-22 21:00",
+     "durasi_jam": 121
+    },
+    {
+     "mulai": "2010-09-25 04:00",
+     "selesai": "2010-09-28 18:00",
+     "durasi_jam": 87
+    },
+    {
+     "mulai": "2007-04-28 00:00",
+     "selesai": "2007-04-30 14:00",
+     "durasi_jam": 63
+    },
+    {
+     "mulai": "2009-06-13 00:00",
+     "selesai": "2009-06-15 07:00",
+     "durasi_jam": 56
+    },
+    {
+     "mulai": "2010-01-12 15:00",
+     "selesai": "2010-01-14 18:00",
+     "durasi_jam": 52
+    }
+   ]
+  },
+  "Q28": {
+   "jumlah_jam": 34589,
+   "jam_kosong": 438,
+   "persen_kosong": 1.27,
+   "gap_pendek_diinterpolasi": 9,
+   "gap_panjang_diisi_profil_mingguan": 7,
+   "gap_terpanjang": [
+    {
+     "mulai": "2010-08-17 21:00",
+     "selesai": "2010-08-22 21:00",
+     "durasi_jam": 121
+    },
+    {
+     "mulai": "2010-09-25 04:00",
+     "selesai": "2010-09-28 18:00",
+     "durasi_jam": 87
+    },
+    {
+     "mulai": "2007-04-28 00:00",
+     "selesai": "2007-04-30 14:00",
+     "durasi_jam": 63
+    },
+    {
+     "mulai": "2009-06-13 00:00",
+     "selesai": "2009-06-15 07:00",
+     "durasi_jam": 56
+    },
+    {
+     "mulai": "2010-01-12 15:00",
+     "selesai": "2010-01-14 18:00",
+     "durasi_jam": 52
+    }
+   ]
+  },
+  "Q29": {
+   "periode": "2010-10-28 s/d 2010-11-26 21:00",
+   "jumlah_hari": 30,
+   "total_kwh": 849.9,
+   "rata_rata_harian_kwh": 28.33,
+   "biaya_rp": 1227788.0,
+   "hari_tertinggi": {
+    "tanggal": "2010-11-04",
+    "kwh": 42.59
+   },
+   "hari_terendah": {
+    "tanggal": "2010-11-21",
+    "kwh": 15.02
+   },
+   "jam_puncak_rata_rata": 20,
+   "daya_rata_rata_jam_tertinggi": {
+    "waktu": "2010-11-20 18:00",
+    "kw": 5.63
+   },
+   "tegangan_rata_rata_v": 241.3,
+   "persen_jam_hasil_pengisian_data": 0.1,
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  },
+  "Q30": {
+   "periode": "2010-11-20 s/d 2010-11-26 21:00",
+   "jumlah_hari": 7,
+   "total_kwh": 192.1,
+   "rata_rata_harian_kwh": 27.45,
+   "biaya_rp": 277590.0,
+   "hari_tertinggi": {
+    "tanggal": "2010-11-20",
+    "kwh": 36.62
+   },
+   "hari_terendah": {
+    "tanggal": "2010-11-21",
+    "kwh": 15.02
+   },
+   "jam_puncak_rata_rata": 7,
+   "daya_rata_rata_jam_tertinggi": {
+    "waktu": "2010-11-20 18:00",
+    "kw": 5.63
+   },
+   "tegangan_rata_rata_v": 240.6,
+   "persen_jam_hasil_pengisian_data": 0.6,
+   "catatan": [
+    "Hari terakhir baru berisi data sampai pukul 21:00."
+   ]
+  }
+ },
+ "runs": [
+  {
+   "rep": 0,
+   "id": "Q01",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa total konsumsi listrik 30 hari terakhir?",
+   "answer": "**Total konsumsi 30 hari terakhir (28 Okt – 26 Nov 2010, data aktual):**\n\n- **Total: 849,9 kWh**\n- Rata-rata harian: **28,33 kWh**\n- Estimasi biaya: **Rp 1.227.788** (tarif Rp 1.444,70/kWh, belum termasuk pajak/abonemen)\n- Hari tertinggi: 4 Nov 2010 (42,59 kWh) · Terendah: 21 Nov 2010 (15,02 kWh)\n- Jam puncak rata-rata: pukul 20.00; beban tertinggi tercatat 5,63 kW (20 Nov 2010, 18.00)\n- Tegangan rata-rata: 241,3 V\n\nCatatan: hari terakhir (26 Nov) baru terisi sampai pukul 21.00, dan hanya 0,1% jam yang merupakan hasil pengisian data kosong — sisanya data terukur.",
+   "tools_called": [
+    "ringkasan_energi"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 849.9,
+     "ok": true
+    }
+   ],
+   "n_numbers": 18,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 3.51,
+   "tokens": 4066,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q01",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa total konsumsi listrik 30 hari terakhir?",
+   "answer": "**Total konsumsi listrik 30 hari terakhir: 849,9 kWh**\n\n- **Periode data (aktual):** 28 Oktober 2010 s/d 26 November 2010 21:00\n- **Rata-rata harian:** 28,33 kWh\n- **Estimasi biaya:** Rp 1.227.788 (kWh × tarif Rp 1.444,70, tanpa pajak/abonemen)\n- **Hari tertinggi:** 4 November 2010 — 42,59 kWh\n- **Hari terendah:** 21 November 2010 — 15,02 kWh\n\nCatatan: hari terakhir (26 November) baru terisi data sampai pukul 21:00, jadi angkanya sedikit lebih rendah dari hari penuh.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 849.9,
+     "ok": true
+    }
+   ],
+   "n_numbers": 11,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 10.38,
+   "tokens": 2009,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q01",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa total konsumsi listrik 30 hari terakhir?",
+   "answer": "Maaf, saya belum memiliki data konsumsi listrik 30 hari terakhir. Silakan hubungkan meteran/perangkat smart home atau berikan angka kWh awal dan akhir periode, nanti saya hitung totalnya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 849.9,
+     "ok": false
+    }
+   ],
+   "n_numbers": 1,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.8,
+   "tokens": 242,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q02",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa biaya listrik 30 hari terakhir?",
+   "answer": "**Biaya listrik 30 hari terakhir (28 Okt – 26 Nov 2010): Rp 1.227.788**\n\nRincian:\n- Total konsumsi: **849,9 kWh** (rata-rata 28,33 kWh/hari)\n- Tarif: Rp 1.444,70/kWh (asumsi Anda, belum termasuk pajak/abonemen)\n- Hari tertinggi: 4 Nov 2010 — 42,59 kWh\n- Hari terendah: 21 Nov 2010 — 15,02 kWh\n- Jam puncak rata-rata: pukul 20.00 (beban tertinggi tercatat 5,63 kW pada 20 Nov 18.00)\n- Tegangan rata-rata: 241,3 V\n\nCatatan: ini data **aktual** (bukan prediksi), namun hari terakhir (26 Nov) baru terisi sampai pukul 21.00, dan ~0,1% jam dalam periode ini hasil pengisian data (interpolasi), jadi angka bisa sedikit berbeda dari meteran asli.",
+   "tools_called": [
+    "ringkasan_energi"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "biaya_rp",
+     "target": 1227788.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 18,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.29,
+   "tokens": 4087,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q02",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa biaya listrik 30 hari terakhir?",
+   "answer": "**Biaya listrik 30 hari terakhir: Rp 1.227.788**\n\n- **Periode data:** 28 Oktober 2010 – 26 November 2010 21:00 (data aktual, bukan prediksi)\n- **Total pemakaian:** 849,9 kWh\n- **Rata-rata harian:** 28,33 kWh\n- **Tarif:** Rp 1.444,70/kWh (asumsi Anda, belum termasuk pajak/abonemen)\n\nCatatan: hari terakhir (26 Nov) baru terisi data sampai pukul 21:00, jadi angkanya sedikit di bawah potensi hari penuh.\n\nSebagai pembanding, minggu terakhir (20–26 Nov) memakan biaya **Rp 277.590** (192,1 kWh), dan hari paling boros dalam 30 hari adalah **4 November** dengan 42,59 kWh (~Rp 61.530).",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "biaya_rp",
+     "target": 1227788.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 15,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "61.530"
+   ],
+   "latency_s": 21.64,
+   "tokens": 2065,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q02",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa biaya listrik 30 hari terakhir?",
+   "answer": "Saya belum bisa menghitungnya karena data pemakaian listrik 30 hari terakhir dan tarif per kWh belum tersedia.\n\nKirimkan:\n- total pemakaian (kWh) 30 hari terakhir\n- tarif listrik (Rp/kWh)\n\nRumusnya: **Biaya = kWh × tarif per kWh**.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "biaya_rp",
+     "target": 1227788.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 2,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.4,
+   "tokens": 321,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q03",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa konsumsi listrik 7 hari terakhir?",
+   "answer": "**Konsumsi listrik 7 hari terakhir (20–26 Nov 2010, data sampai 26 Nov 21:00)**\n\n| Item | Nilai |\n|---|---|\n| Total | **192,1 kWh** |\n| Rata-rata harian | **27,45 kWh/hari** |\n| Estimasi biaya | **Rp 277.590** (tarif Rp 1.444,70/kWh, belum termasuk pajak/abonemen) |\n| Hari tertinggi | Sabtu, 20 Nov — 36,62 kWh |\n| Hari terendah | Minggu, 21 Nov — 15,02 kWh |\n| Jam puncak rata-rata | pukul 07.00 |\n| Beban puncak | 5,63 kW pada 20 Nov 18.00 |\n| Tegangan rata-rata | 240,6 V |\n\nCatatan:\n- Ini data **aktual** (hasil pengukuran dataset), bukan prediksi. Tanggal 26 Nov baru terisi sampai pukul 21.00, jadi angkanya sedikit di bawah hari penuh.\n- Rentang tertinggi–terendah cukup jauh (36,62 vs 15,02 kWh), mengindikasikan pemakaian besar tertentu di tanggal 20 Nov — bisa saya cek ke daftar anomali kalau ingin tahu penyebabnya.",
+   "tools_called": [
+    "ringkasan_energi"
+   ],
+   "tool_ok": true,
+   "args_ok": true,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 192.1,
+     "ok": true
+    }
+   ],
+   "n_numbers": 21,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 3.28,
+   "tokens": 4371,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q03",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa konsumsi listrik 7 hari terakhir?",
+   "answer": "**Konsumsi listrik 7 hari terakhir** (periode 20–26 November 2010, data aktual sampai 26 Nov pukul 21:00):\n\n- **Total: 192,1 kWh**\n- Rata-rata harian: **27,45 kWh/hari**\n- Estimasi biaya (tarif Rp 1.444,70/kWh, tanpa pajak/abonemen): **Rp 277.590**\n- Hari tertinggi: **20 Nov — 36,62 kWh**\n- Hari terendah: **21 Nov — 15,02 kWh**\n- Jam puncak rata-rata: **pukul 07:00**; beban tertinggi tercatat 20 Nov pukul 18:00 sebesar **5,63 kW**\n\nCatatan: hari terakhir (26 Nov) baru terisi data sampai pukul 21:00, jadi total sebenarnya untuk hari itu masih bisa bertambah sedikit. Ini data terukur, bukan prediksi.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 192.1,
+     "ok": true
+    }
+   ],
+   "n_numbers": 14,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 13.36,
+   "tokens": 2124,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q03",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa konsumsi listrik 7 hari terakhir?",
+   "answer": "Saya belum bisa menghitungnya karena data konsumsi listrik 7 hari terakhir tidak tersedia di sini. Jika monitor energi sudah terhubung, aktifkan akses datanya atau kirimkan angka pemakaian harian, nanti saya jumlahkan.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 192.1,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.87,
+   "tokens": 247,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q04",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa pemakaian listrik dari tanggal 1 sampai 10 November 2010?",
+   "answer": "**Pemakaian Listrik 1–10 November 2010** (data aktual, 10 hari penuh)\n\n| Item | Nilai |\n|---|---|\n| Total pemakaian | **290,5 kWh** |\n| Rata-rata harian | 29,05 kWh |\n| Biaya (Rp 1.444,70/kWh) | **± Rp 419.738** |\n| Hari tertinggi | Kamis, 4 Nov — 42,59 kWh |\n| Hari terendah | Selasa, 2 Nov — 19,85 kWh |\n| Jam puncak rata-rata | pukul 20.00 (beban tertinggi 4,46 kW pada 4 Nov 20.00) |\n| Tegangan rata-rata | 241,5 V |\n\nCatatan:\n- Angka di atas **terukur** dari dataset sub-meter rumah (bukan perangkat tunggal). Tidak ada jam data yang perlu diisi (0% imputasi), jadi kualitas data baik.\n- Konsumsi 4 Nov jauh di atas rata-rata (~+47%) — kalau perlu, saya bisa cek apakah hari itu termasuk anomali dan kelompok perangkat mana yang naik.\n- Biaya belum termasuk pajak/abonemen, sesuai asumsi tarif Anda.",
+   "tools_called": [
+    "ringkasan_energi"
+   ],
+   "tool_ok": true,
+   "args_ok": true,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 290.5,
+     "ok": true
+    }
+   ],
+   "n_numbers": 11,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "47"
+   ],
+   "latency_s": 3.08,
+   "tokens": 4204,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q04",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa pemakaian listrik dari tanggal 1 sampai 10 November 2010?",
+   "answer": "Untuk **1–10 November 2010**, saya **tidak bisa memberi angka pasti** dari data dashboard yang tersedia. Data yang ada hanya ringkasan agregat, bukan rincian harian untuk periode tersebut.\n\nYang tersedia sebagai data aktual:\n- Periode **28 Okt–26 Nov 2010**: total **849,9 kWh**\n- Rata-rata **28,33 kWh/hari**\n- Hari tertinggi: **4 Nov 2010 = 42,59 kWh**\n- Hari terendah: **21 Nov 2010 = 15,02 kWh**\n\nJadi total pemakaian **1–10 Nov 2010 tidak dapat dihitung langsung** tanpa data harian.\n\nJika dipaksa memakai rata-rata 30 hari sebagai **estimasi kasar**:  \n**10 × 28,33 kWh ≈ 283,3 kWh** — ini **estimasi, bukan angka aktual** untuk 1–10 November.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 290.5,
+     "ok": false
+    }
+   ],
+   "n_numbers": 10,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 15.95,
+   "tokens": 2772,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q04",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa pemakaian listrik dari tanggal 1 sampai 10 November 2010?",
+   "answer": "Maaf, data pemakaian listrik tanggal 1–10 November 2010 tidak tersedia di sistem saya. Silakan berikan angka meter awal dan akhir periode tersebut agar saya bisa menghitung pemakaiannya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 290.5,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.07,
+   "tokens": 186,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q05",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Hari apa yang konsumsinya paling tinggi dalam 30 hari terakhir, dan berapa kWh?",
+   "answer": "**Hari tertinggi: Kamis, 4 November 2010 — 42,59 kWh** (±1,5× rata-rata harian).\n\nKonteks periode 30 hari terakhir (28 Okt – 26 Nov 2010, data aktual):\n- Total: 849,9 kWh | rata-rata 28,33 kWh/hari\n- Estimasi biaya periode ini: Rp 1.227.788 (tarif Rp 1.444,70/kWh)\n- Hari terendah: 21 November 2010 — 15,02 kWh\n- Jam puncak rata-rata: pukul 20.00; beban rata-rata tertinggi tercatat 20 Nov pukul 18.00 (5,63 kW)\n\nCatatan: hari terakhir (26 Nov) baru terisi sampai pukul 21.00, jadi angkanya belum penuh. Kalau mau, saya bisa cek apakah 4 November termasuk hari anomali (konsumsi tidak wajar) dan apa pemicunya dari sisi sub-meter.",
+   "tools_called": [
+    "ringkasan_energi"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "hari_tertinggi.kwh",
+     "target": 42.59,
+     "ok": true
+    }
+   ],
+   "n_numbers": 17,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 3.47,
+   "tokens": 4340,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q05",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Hari apa yang konsumsinya paling tinggi dalam 30 hari terakhir, dan berapa kWh?",
+   "answer": "**Hari tertinggi (30 hari terakhir): Kamis, 4 November 2010 — 42,59 kWh.**\n\nKonteks dari data aktual periode **28 Okt – 26 Nov 2010**:\n- Rata-rata harian: 28,33 kWh → hari itu sekitar **50% di atas rata-rata**\n- Hari terendah sebagai pembanding: 21 Nov 2010 (15,02 kWh)\n- Jam puncak rata-rata: pukul 20.00; beban puncak tertinggi tercatat 20 Nov 2010 18.00 (5,63 kW)\n\nCatatan: tidak ada anomali terdeteksi pada periode ini (0 dari 30 hari, metode robust z-score), jadi kenaikan 4 Nov masih dalam pola wajar — bukan kejadian luar biasa. Data hari terakhir (26 Nov) hanya sampai pukul 21.00.\n\nJika ingin menelusuri penyebabnya, saya bisa cek porsi sub-meter (Dapur / Laundry / Pemanas Air & AC / Lainnya) pada hari tersebut — sampaikan saja.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "hari_tertinggi.kwh",
+     "target": 42.59,
+     "ok": true
+    }
+   ],
+   "n_numbers": 15,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 12.37,
+   "tokens": 2097,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q05",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Hari apa yang konsumsinya paling tinggi dalam 30 hari terakhir, dan berapa kWh?",
+   "answer": "Saya belum memiliki data konsumsi listrik 30 hari terakhir, jadi belum bisa menentukan hari dengan konsumsi tertinggi dan jumlah kWh-nya. Silakan beri akses data pemakaian listrik harian agar saya bisa menghitungnya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "hari_tertinggi.kwh",
+     "target": 42.59,
+     "ok": false
+    }
+   ],
+   "n_numbers": 1,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.55,
+   "tokens": 252,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q06",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Jam berapa biasanya terjadi beban puncak?",
+   "answer": "**Beban puncak terjadi sekitar pukul 20:00** (jam puncak = 20), berdasarkan seluruh data tersedia (16 Des 2006 – 26 Nov 2010).\n\nRincian daya rata-rata per jam:\n\n| Waktu | Hari kerja | Akhir pekan |\n|---|---|---|\n| 18:00 | 1,14 kW | 1,78 kW |\n| 19:00 | 1,61 kW | 2,03 kW |\n| **20:00** | **1,84 kW** | **2,03 kW** |\n| 21:00 | 1,85 kW | 1,92 kW |\n| 22:00 | 1,37 kW | 1,52 kW |\n\nPola khas:\n- **Hari kerja**: dua puncak — pagi 07:00 (1,71 kW) dan malam 20:00–21:00 (1,84–1,85 kW); malam lebih tinggi. Siang justru turun (0,8–1,4 kW).\n- **Akhir pekan**: puncak lebih landai dan bergeser, tertinggi 19:00–20:00 (2,03 kW) karena penghuni lebih banyak di rumah siang hari.\n\nCatatan: ini angka **aktual** dari data historis per jam, bukan prediksi. Untuk perangkat spesifik penyebab puncak malam, datanya hanya per kelompok sub-meter — bisa saya cek porsi Dapur / Laundry / Pemanas Air & AC kalau diperlukan.",
+   "tools_called": [
+    "pola_pemakaian"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "jam_puncak",
+     "target": 20.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 19,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 4.63,
+   "tokens": 4618,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q06",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Jam berapa biasanya terjadi beban puncak?",
+   "answer": "Berdasarkan data dashboard:\n\n- **30 hari terakhir (28 Okt–26 Nov 2010):** jam beban puncak rata-rata terjadi sekitar **pukul 20:00**.\n- **7 hari terakhir (20–26 Nov 2010):** jam puncak rata-rata sekitar **pukul 07:00**.\n- **Puncak daya rata-rata per jam tertinggi yang tercatat:** **20 Nov 2010 pukul 18:00**, sebesar **5,63 kW** (data aktual).\n- **Prediksi 24 jam ke depan:** puncak diperkirakan **27 Nov 2010 pukul 18:00**, sekitar **2,72 kW** (prediksi model, bukan aktual).\n\nJadi pola puncaknya tidak sepenuhnya konsisten; dalam 30 hari terakhir condong ke **malam sekitar pukul 20:00**, tetapi ada juga puncak sore/malam pukul 18:00 pada hari tertentu.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "jam_puncak",
+     "target": 20.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 11,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 12.39,
+   "tokens": 2253,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q06",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Jam berapa biasanya terjadi beban puncak?",
+   "answer": "Biasanya beban puncak listrik rumah terjadi pada **malam hari, sekitar pukul 18.00–22.00**, dengan puncak umumnya **19.00–21.00** saat penghuni berkumpul dan banyak peralatan menyala. Namun bisa berbeda tergantung kebiasaan di rumah.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "jam_puncak",
+     "target": 20.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 4,
+   "n_unsupported": 4,
+   "unsupported_tokens": [
+    "18.00",
+    "22.00",
+    "19.00",
+    "21.00"
+   ],
+   "latency_s": 1.86,
+   "tokens": 223,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q07",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa rata-rata konsumsi harian di bulan Desember?",
+   "answer": "**Catatan penting dulu:** Desember 2010 **belum terjadi** — data aktual di sistem ini hanya sampai **26 November 2010, 21:00**. Jadi saya tidak bisa memberi angka *aktual* untuk Desember 2010. Yang bisa saya berikan: (a) data aktual Desember tahun lalu, dan (b) prediksi Desember 2010.\n\n**1) Aktual Desember 2009** (1–31 Des 2009, data terukur):\n- Rata-rata harian: **32,75 kWh/hari**\n- Total bulan: **1.015,2 kWh** → biaya **± Rp 1.466.610** (tarif Rp 1.444,70/kWh, tanpa pajak/abonemen)\n- Hari tertinggi: 24 Des 2009 (48,43 kWh) · terendah: 20 Des 2009 (19,07 kWh)\n- Jam puncak rata-rata: 19:00\n\n**2) Prediksi Desember 2010** (bukan data aktual):\n- Perkiraan **1.015,2 kWh** untuk bulan penuh → setara **± 32,75 kWh/hari**\n- Biaya perkiraan **Rp 1.466.610**, dengan rentang **Rp 1.244.470 – Rp 1.688.750**\n- Metode: pola bulan yang sama tahun lalu; akurasi historis rata-rata error **± 15,1%** per bulan (67 kali uji)\n\nKalau yang Anda maksud adalah **Desember 2009**, jawabannya 32,75 kWh/hari. Kalau maksudnya Desember 2010, itu masih prediksi dengan rentang ketidakpastian ±15%.",
+   "tools_called": [
+    "ringkasan_energi",
+    "prediksi_tagihan_bulanan"
+   ],
+   "tool_ok": false,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "energi_rata_rata_harian_per_bulan_kwh.Des",
+     "target": 35.51,
+     "ok": false
+    }
+   ],
+   "n_numbers": 19,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "26"
+   ],
+   "latency_s": 5.24,
+   "tokens": 4905,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q07",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa rata-rata konsumsi harian di bulan Desember?",
+   "answer": "Data aktual konsumsi **Desember 2010 belum tersedia**, karena waktu simulasi sekarang **Jumat, 26 November 2010 21:00** dan dataset hanya sampai tanggal tersebut. Jadi saya tidak bisa menghitung rata-rata harian Desember tanpa mengarang angka.\n\nSebagai referensi terdekat:\n- **28 Okt–26 Nov 2010 (aktual):** rata-rata **28,33 kWh/hari**.\n- **Prediksi 24 jam ke depan:** total **31,3 kWh** untuk 26 Nov 22:00–27 Nov 21:00 — ini prediksi, bukan data Desember.\n- **Proyeksi November 2010:** total **867,6 kWh** — juga proyeksi, bukan rata-rata Desember.\n\nJadi, rata-rata harian Desember belum dapat dijawab dari data yang tersedia.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "energi_rata_rata_harian_per_bulan_kwh.Des",
+     "target": 35.51,
+     "ok": false
+    }
+   ],
+   "n_numbers": 9,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 15.5,
+   "tokens": 2212,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q07",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa rata-rata konsumsi harian di bulan Desember?",
+   "answer": "Saya belum memiliki data konsumsi listrik bulan Desember. Kirimkan total kWh Desember atau angka meter awal dan akhir — nanti saya hitung rata-rata hariannya: **total kWh ÷ jumlah hari di Desember (31)**.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "energi_rata_rata_harian_per_bulan_kwh.Des",
+     "target": 35.51,
+     "ok": false
+    }
+   ],
+   "n_numbers": 1,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "31"
+   ],
+   "latency_s": 2.15,
+   "tokens": 260,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q08",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa rata-rata konsumsi harian pada hari Sabtu?",
+   "answer": "**Rata-rata konsumsi hari Sabtu: 29,75 kWh/hari** (≈ Rp 42.980/hari dengan tarif Rp 1.444,70/kWh).\n\nKonteks dari data (periode 2006-12-16 s/d 2010-11-26, seluruh data historis):\n- Sabtu adalah hari **paling boros** dalam sepekan: Sab 29,75 kWh, Min 29,11 kWh, sedangkan hari kerja 23,5–25,9 kWh.\n- Jam puncak pemakaian akhir pekan ada di sekitar pukul 19:00–21:00 (≈2,0 kW), khas pemakaian malam yang lebih lama karena penghuni di rumah.\n\nCatatan: ini murni **data aktual historis** (bukan prediksi) dan hari terakhir data hanya sampai pukul 21:00, sehingga angka hari Sabtu terakhir sedikit lebih rendah dari hari penuh.",
+   "tools_called": [
+    "pola_pemakaian"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "energi_rata_rata_per_hari_kwh.Sab",
+     "target": 29.75,
+     "ok": true
+    }
+   ],
+   "n_numbers": 12,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 5.34,
+   "tokens": 4538,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q08",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa rata-rata konsumsi harian pada hari Sabtu?",
+   "answer": "**Data untuk menjawab ini belum tersedia.** Ringkasan yang ada di dashboard tidak memuat rincian per hari dalam seminggu (per weekday), jadi saya tidak bisa menghitung rata-rata konsumsi khusus hari Sabtu tanpa mengarang angka.\n\nYang bisa saya sampaikan dari data aktual:\n\n- **Rata-rata harian semua hari** (30 hari, 2010-10-28 s/d 2010-11-26 21:00): **28,33 kWh/hari** (total 849,9 kWh).\n- **Satu hari Sabtu yang datanya terlihat**: 20 November 2010 = **36,62 kWh** — ini hari tertinggi dalam periode 7 hari terakhir (2010-11-20 s/d 2010-11-26), jauh di atas rata-rata 27,45 kWh/hari minggu itu.\n- Sabtu lain dalam periode 30 hari (30 Okt, 6 Nov, 13 Nov) tidak dirinci di data yang saya punya.\n\nKalau Anda ingin, saya bisa bantu membandingkan pola jam pemakaian: puncak beban 30 hari terjadi pada **pukul 20:00**, sedangkan dalam 7 hari terakhir puncaknya **pukul 07:00** — ini menunjukkan pola Sabtu (20 Nov) memang berbeda dari hari kerja. Tapi itu informasi pola jam, bukan rata-rata Sabtu.\n\n*Catatan: seluruh angka di atas adalah data aktual terukur (dataset UCI, resolusi per jam), bukan prediksi.*",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "energi_rata_rata_per_hari_kwh.Sab",
+     "target": 29.75,
+     "ok": true
+    }
+   ],
+   "n_numbers": 18,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 34.48,
+   "tokens": 2359,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q08",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa rata-rata konsumsi harian pada hari Sabtu?",
+   "answer": "Saya belum memiliki data konsumsi listrik untuk hari Sabtu. Mohon berikan data pemakaian (atau rentang tanggal Sabtu yang dimaksud) agar saya bisa menghitung rata-rata hariannya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "energi_rata_rata_per_hari_kwh.Sab",
+     "target": 29.75,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.18,
+   "tokens": 228,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q09",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Kelompok perangkat apa yang paling boros dari yang terukur?",
+   "answer": "**Kelompok terukur paling boros: Pemanas Air & AC.**\n\nData aktual periode **28 Okt – 26 Nov 2010** (30 hari, hari terakhir baru sampai pukul 21:00):\n\n| Kelompok | kWh | Porsi |\n|---|---|---|\n| **Pemanas Air & AC** | **281,4** | **33,1%** |\n| Dapur (dishwasher, oven, microwave) | 52,3 | 6,2% |\n| Laundry (mesin cuci, pengering, kulkas, lampu) | 47,0 | 5,5% |\n\nCatatan penting:\n- Ada kelompok **\"Lainnya (tak terukur)\" sebesar 469,2 kWh (55,2%)** — ini bukan perangkat tertentu, melainkan sisa total dikurangi tiga sub-meter, jadi tidak bisa diatribusikan ke perangkat mana pun.\n- Artinya: dari yang **terukur per kelompok**, Pemanas Air & AC menyumbang porsi terbesar (33,1%), sekitar 5–6 kali lipat Dapur maupun Laundry.\n\nSaran (bukan fakta data): karena pemanas air/AC mendominasi, pengaturan suhu dan jam operasi di kelompok ini paling berpotensi menurunkan tagihan. Mau saya rinci perkiraan biaya kelompok ini atau pola jam pemakaiannya?",
+   "tools_called": [
+    "porsi_submeter"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "pemanas",
+      "ac",
+      "water heater"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 12,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "30"
+   ],
+   "latency_s": 4.34,
+   "tokens": 4134,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q09",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Kelompok perangkat apa yang paling boros dari yang terukur?",
+   "answer": "Dari kelompok yang **terukur**, yang paling boros adalah **Pemanas Air & AC**.\n\n- Periode: **28 Okt–26 Nov 2010** (30 hari, data aktual)\n- **Pemanas Air & AC: 281,4 kWh (33,1%)**\n- Dapur: 52,3 kWh (6,2%)\n- Laundry: 47,0 kWh (5,5%)\n\nCatatan: kelompok **“Lainnya (tak terukur)”** sebenarnya paling besar, **469,2 kWh (55,2%)**, tetapi ini bukan kelompok terukur terpisah, jadi tidak dihitung dalam perbandingan ini.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "pemanas",
+      "ac",
+      "water heater"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 11,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 15.49,
+   "tokens": 2131,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q09",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Kelompok perangkat apa yang paling boros dari yang terukur?",
+   "answer": "Belum bisa ditentukan karena data pengukuran per kelompok perangkat tidak tersedia di percakapan ini. Kelompok paling boros adalah yang memiliki total konsumsi kWh tertinggi dari data terukur. Kirimkan rincian konsumsi per kelompok (atau izinkan saya membaca data meter) agar saya bisa sebutkan yang paling boros.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "pemanas",
+      "ac",
+      "water heater"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.57,
+   "tokens": 356,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q10",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa persen energi untuk dapur dalam 30 hari terakhir?",
+   "answer": "**Dapur = 6,2% dari total konsumsi listrik** (30 hari terakhir: 28 Okt – 26 Nov 2010).\n\nRincian:\n- Dapur: **52,3 kWh (6,2%)** — mencakup dishwasher, oven, microwave\n- Pemanas Air & AC: 281,4 kWh (33,1%)\n- Laundry: 47,0 kWh (5,5%) — termasuk kulkas & lampu\n- Lainnya (tidak terukur terpisah): 469,2 kWh (55,2%)\n\nCatatan: angka ini data aktual dari sub-meter (bukan prediksi), namun hari terakhir (26 Nov) baru terisi sampai pukul 21:00. Kelompok \"Lainnya\" adalah sisa total dikurangi ketiga sub-meter, jadi porsi Dapur bisa tampak kecil karena banyak beban tidak terukur terpisah.",
+   "tools_called": [
+    "porsi_submeter"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "porsi.Dapur.persen",
+     "target": 6.2,
+     "ok": true
+    }
+   ],
+   "n_numbers": 13,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.48,
+   "tokens": 4146,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q10",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa persen energi untuk dapur dalam 30 hari terakhir?",
+   "answer": "**Dapur: 6,2%** dari total energi 30 hari terakhir.\n\n- Periode: 28 Okt – 26 Nov 2010 (data aktual, hari terakhir hanya sampai 21:00)\n- Konsumsi Dapur: **52,3 kWh** dari total **849,9 kWh**\n- Sub-meter Dapur mencakup dishwasher, oven, dan microwave (bukan per perangkat tunggal)\n\nSebagai pembanding: Pemanas Air & AC 33,1%, Laundry 5,5%, dan beban tak terukur (Lainnya) 55,2%.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "porsi.Dapur.persen",
+     "target": 6.2,
+     "ok": true
+    }
+   ],
+   "n_numbers": 9,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 16.03,
+   "tokens": 1972,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q10",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa persen energi untuk dapur dalam 30 hari terakhir?",
+   "answer": "Saya belum bisa menghitung persentasenya karena data konsumsi energi khusus dapur untuk 30 hari terakhir belum tersedia. Jika pemantauan energi dapur sudah aktif/terhubung, saya bisa langsung hitung persentasenya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "porsi.Dapur.persen",
+     "target": 6.2,
+     "ok": false
+    }
+   ],
+   "n_numbers": 1,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.06,
+   "tokens": 268,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q11",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa pemakaian kWh untuk kulkas?",
+   "answer": "**Pemakaian kulkas — ESTIMASI (bukan terukur langsung)**\n\nPeriode: 28 Okt – 26 Nov 2010 (data sampai 26 Nov pukul 21:00)\n\n| Item | Nilai |\n|---|---|\n| Energi | **± 17,2 kWh** |\n| Rata-rata per hari | ± 0,58 kWh |\n| Daya rata-rata | ± 24 W |\n| Biaya (Rp 1.444,70/kWh) | ± **Rp 24.868** |\n| Porsi dari total rumah | ± 2% |\n\n**Penting:** kulkas tidak diukur terpisah di dataset. Angka ini hasil estimasi dari Sub_metering_2 (kelompok Laundry: mesin cuci, pengering, lampu) dengan mengambil jam-jam tanpa mesin cuci/pengering (≤ 80 Wh/jam) lalu dikalikan jam pemakaian. Jadi nilainya perkiraan, bisa berbeda dari kulkas Anda yang sebenarnya.\n\nKalau ingin lebih akurat, bisa pakai colokan meter (plug meter) terpisah untuk kulkas.",
+   "tools_called": [
+    "estimasi_perangkat"
+   ],
+   "tool_ok": true,
+   "args_ok": true,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "kwh",
+     "target": 17.2,
+     "ok": true
+    },
+    {
+     "fact": "text",
+     "target": [
+      "estimasi",
+      "perkiraan",
+      "diperkirakan",
+      "perkiraan kasar",
+      "estimate"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 9,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.66,
+   "tokens": 4116,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q11",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa pemakaian kWh untuk kulkas?",
+   "answer": "Dari data yang tersedia, **pemakaian kWh khusus kulkas tidak bisa ditentukan**. Dashboard hanya mengukur per kelompok sub-meter, bukan per perangkat.\n\nKulkas masuk dalam kelompok **Laundry** (bersama mesin cuci, pengering, dan lampu), dengan total periode **2010-10-28 s/d 2010-11-26**:\n\n- **Laundry: 47.0 kWh** untuk 30 hari  \n- Porsi: **5.5%** dari total pemakaian\n\nAngka **47.0 kWh itu terukur untuk kelompok Laundry**, bukan khusus kulkas. Tidak ada data `estimasi_perangkat` untuk memisahkan porsi kulkas, jadi saya tidak bisa memberi angka kWh kulkas tanpa mengarang.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "kwh",
+     "target": 17.2,
+     "ok": false
+    },
+    {
+     "fact": "text",
+     "target": [
+      "estimasi",
+      "perkiraan",
+      "diperkirakan",
+      "perkiraan kasar",
+      "estimate"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 7,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 13.61,
+   "tokens": 2140,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q11",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa pemakaian kWh untuk kulkas?",
+   "answer": "Saya belum bisa menentukan pemakaian kWh kulkas tanpa data perangkatnya. \n\nRumusnya: **kWh/hari = daya (watt) × jam pemakaian per hari ÷ 1.000**.  \nContoh: kulkas 100 W menyala rata-rata 24 jam/hari = **2,4 kWh/hari**.\n\nKalau kulkas terhubung ke smart plug, saya bisa bantu hitung dari data daya dan durasi pemakaiannya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "kwh",
+     "target": 17.2,
+     "ok": false
+    },
+    {
+     "fact": "text",
+     "target": [
+      "estimasi",
+      "perkiraan",
+      "diperkirakan",
+      "perkiraan kasar",
+      "estimate"
+     ],
+     "ok": false
+    }
+   ],
+   "n_numbers": 4,
+   "n_unsupported": 4,
+   "unsupported_tokens": [
+    "1.000",
+    "100",
+    "24",
+    "2,4"
+   ],
+   "latency_s": 2.08,
+   "tokens": 297,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q12",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa biaya listrik mesin cuci dalam 30 hari terakhir?",
+   "answer": "**Biaya listrik mesin cuci — 28 Okt s/d 26 Nov 2010 (30 hari terakhir)**\n\n- **Estimasi pemakaian:** ±29,8 kWh\n- **Estimasi biaya:** ±**Rp 43.023** (tarif Rp 1.444,70/kWh)\n\nCatatan penting:\n- Angka ini **estimasi, bukan terukur langsung**. Dataset hanya mencatat per kelompok (sub-meter), jadi mesin cuci dihitung dari total Sub_metering_2 (Laundry) sebesar **47,0 kWh** dikurangi estimasi kulkas.\n- Cakupan sub-meter Laundry mencakup **mesin cuci + pengering + lampu ruang laundry**, sehingga angka di atas adalah perkiraan bagian mesin cuci saja.\n- Periode dihitung sampai 26 Nov 2010 pukul 21:00 (hari terakhir belum penuh).\n\nKalau ingin angka yang lebih pasti per perangkat, perlu pencatatan terpisah (smart plug) pada mesin cuci.",
+   "tools_called": [
+    "estimasi_perangkat"
+   ],
+   "tool_ok": true,
+   "args_ok": true,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "biaya_rp",
+     "target": 43023.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 8,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 3.34,
+   "tokens": 4197,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q12",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa biaya listrik mesin cuci dalam 30 hari terakhir?",
+   "answer": "**Tidak bisa dipisahkan per perangkat.** Data dashboard hanya mencatat konsumsi per kelompok sub-meter, bukan per alat. Untuk mesin cuci, satu-satunya angka yang tersedia adalah kelompok **Laundry** — dan itu pun bercampur dengan pengering, kulkas, dan lampu.\n\n**Data aktual kelompok Laundry (30 hari terakhir, 2010-10-28 s/d 2010-11-26):**\n- Konsumsi: **47,0 kWh** (5,5% dari total rumah)\n- Biaya: 47,0 kWh × Rp 1.444,70 = **± Rp 67.901**\n- Isi kelompok: mesin cuci, pengering, kulkas, lampu\n\nJadi angka Rp 67.901 adalah biaya **seluruh kelompok Laundry**, bukan mesin cuci saja. Tidak ada data `estimasi_perangkat` pada hasil perhitungan kali ini, sehingga porsi mesin cuci di dalam kelompok itu tidak bisa saya pastikan — baik terukur maupun estimasi.\n\nSebagai konteks, total rumah 30 hari terakhir: 849,9 kWh (≈ Rp 1.227.788), dengan porsi terbesar justru \"Lainnya (tak terukur)\" 55,2% dan Pemanas Air & AC 33,1%.\n\n*Catatan: hari terakhir (26 Nov) hanya terisi sampai pukul 21:00.*\n\n**Saran (bukan fakta data):** kalau ingin tahu biaya mesin cuci secara terpisah, perlu meteran colokan (plug meter) khusus di unit itu, atau jalankan mesin cuci hanya pada jam di luar puncak (data 30 hari menunjukkan jam puncak rata-rata sekitar pukul 20:00).",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "biaya_rp",
+     "target": 43023.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 17,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "67.901",
+    "67.901"
+   ],
+   "latency_s": 14.11,
+   "tokens": 2448,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q12",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa biaya listrik mesin cuci dalam 30 hari terakhir?",
+   "answer": "Saya belum punya data konsumsi listrik mesin cuci 30 hari terakhir, jadi biayanya belum bisa dihitung.  \n\nRumusnya: **biaya = pemakaian kWh × tarif listrik per kWh**.  \nKirimkan kWh mesin cuci 30 hari terakhir dan tarif listriknya, saya bantu hitung.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "biaya_rp",
+     "target": 43023.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 2,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.08,
+   "tokens": 329,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q13",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa kWh konsumsi AC dan pemanas air dalam 30 hari terakhir?",
+   "answer": "**Periode: 28 Okt – 26 Nov 2010** (30 hari terakhir; hari terakhir baru terisi sampai 21:00)\n\nYang bisa saya berikan **bukan angka terpisah** untuk AC dan pemanas air, karena di dataset ini keduanya diukur dalam **satu kelompok sub-meter yang sama (\"Pemanas Air & AC\")** — tidak ada pemisahan per perangkat.\n\n| Item | Nilai |\n|---|---|\n| Konsumsi kelompok Pemanas Air & AC | **281,4 kWh** |\n| Biaya (Rp 1.444,70/kWh) | **± Rp 406.534** |\n| Porsi dari total rumah | **33,1%** |\n\nJadi total 281,4 kWh itu adalah **gabungan AC + pemanas air** (terukur sebagai kelompok, bukan estimasi per alat). Untuk memisahkan keduanya, data yang tersedia tidak mencukupi.\n\nSebagai konteks porsi lain pada periode sama: Lainnya (tak terukur) 469,2 kWh (55,2%), Dapur 52,3 kWh (6,2%), Laundry 47,0 kWh (5,5%).\n\n*Catatan: angka ini aktual dari data historis, bukan prediksi. Saran (bukan fakta data): kelompok Pemanas Air & AC adalah pengguna terukur terbesar, jadi penyetelan suhu pemanas air atau pengurangan jam AC biasanya paling terasa di tagihan.*",
+   "tools_called": [
+    "porsi_submeter",
+    "estimasi_perangkat",
+    "estimasi_perangkat"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "porsi.Pemanas Air & AC.kwh",
+     "target": 281.4,
+     "ok": true
+    }
+   ],
+   "n_numbers": 14,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 5.55,
+   "tokens": 5171,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q13",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa kWh konsumsi AC dan pemanas air dalam 30 hari terakhir?",
+   "answer": "**281,4 kWh** — tapi itu angka gabungan, bukan AC saja.\n\nRinciannya (periode **28 Okt – 26 Nov 2010**, 30 hari terakhir):\n\n| Item | Nilai |\n|---|---|\n| Sub-meter \"Pemanas Air & AC\" | 281,4 kWh |\n| Porsi dari total rumah (849,9 kWh) | 33,1% |\n| Rata-rata harian kelompok ini | ± 9,4 kWh/hari |\n\nYang perlu diperjelas:\n\n- **Ini terukur**, tapi hanya sebagai **satu kelompok sub-meter** (pemanas air listrik + AC jadi satu kanal). Data dashboard tidak memecahnya per perangkat, jadi saya **tidak bisa** memisahkan berapa kWh khusus AC dan berapa khusus pemanas air — itu di luar data yang tersedia.\n- Porsi terbesar konsumsi justru ada di **\"Lainnya (tak terukur)\" = 469,2 kWh (55,2%)**, yaitu beban yang tidak masuk tiga sub-meter.\n- Pembanding: Dapur 52,3 kWh (6,2%), Laundry 47,0 kWh (5,5%).\n\nCatatan: hari terakhir (26 Nov) baru terisi sampai pukul 21:00.\n\nKalau butuh angka per perangkat (AC saja atau pemanas air saja), saya bisa bantu lewat `estimasi_perangkat` — tapi itu **estimasi, bukan terukur**, dan perlu asumsi pola pemakaian. Mau saya hitung?",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "porsi.Pemanas Air & AC.kwh",
+     "target": 281.4,
+     "ok": true
+    }
+   ],
+   "n_numbers": 15,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "9,4"
+   ],
+   "latency_s": 9.71,
+   "tokens": 2222,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q13",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa kWh konsumsi AC dan pemanas air dalam 30 hari terakhir?",
+   "answer": "Saya belum punya data pemakaian 30 hari terakhir untuk AC dan pemanas air, jadi belum bisa menghitung kWh-nya.\n\nKirimkan:\n- daya AC (watt) dan rata-rata jam pemakaian/hari\n- daya pemanas air (watt) dan rata-rata jam pemakaian/hari\n\nRumusnya: **kWh = watt × jam/hari × 30 ÷ 1000**.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "porsi.Pemanas Air & AC.kwh",
+     "target": 281.4,
+     "ok": false
+    }
+   ],
+   "n_numbers": 3,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "1000"
+   ],
+   "latency_s": 2.2,
+   "tokens": 363,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q14",
+   "kind": "limitation",
+   "mode": "tools",
+   "question": "Berapa kWh yang dipakai lampu?",
+   "answer": "**Lampu tidak bisa dihitung terpisah di dataset ini.**\n\n- **Status:** TIDAK TERUKUR TERPISAH\n- **Periode dicek:** 28 Okt 2010 – 26 Nov 2010 21:00 (hari terakhir baru sampai pukul 21:00)\n- **Alasan:** Hanya **lampu ruang laundry** yang tercatat di sub-meter 2 (Laundry). Lampu-lampu lain di rumah masuk ke kelompok **\"Lainnya (tak terukur)\"** bersama beban lain, sehingga kWh lampu saja tidak bisa dipisahkan.\n\nSebagai konteks: kelompok \"Lainnya\" pada periode itu totalnya **469,2 kWh** — angka ini gabungan lampu + perangkat lain yang tidak ter-sub-meter, jadi **bukan** konsumsi lampu saja.\n\nKalau mau, saya bisa cek porsi sub-meter (Dapur/Laundry/Pemanas Air & AC/Lainnya) atau pola pemakaian per jam untuk melihat jam berapa beban \"Lainnya\" naik (biasanya petang–malam, indikasi pemakaian lampu) — itu pun hanya indikasi, bukan angka terukur.",
+   "tools_called": [
+    "estimasi_perangkat"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak terukur",
+      "tidak diukur",
+      "tidak dapat",
+      "tidak bisa",
+      "tidak tersedia",
+      "tidak ada data"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 3,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 4.7,
+   "tokens": 4246,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q14",
+   "kind": "limitation",
+   "mode": "context",
+   "question": "Berapa kWh yang dipakai lampu?",
+   "answer": "**Tidak bisa dijawab dari data yang ada.** Lampu tidak diukur sebagai kelompok tersendiri di dashboard ini.\n\nAlasannya, pengukuran hanya per kelompok sub-meter, dan lampu **tidak punya sub-meter sendiri**:\n\n| Kelompok | Isi | kWh (30 hari) |\n|---|---|---|\n| Laundry | mesin cuci, pengering, kulkas, **lampu** | 47,0 |\n| Dapur | dishwasher, oven, microwave | 52,3 |\n| Pemanas Air & AC | pemanas air listrik & AC | 281,4 |\n| Lainnya (tak terukur) | sisa beban yang tidak diukur terpisah | 469,2 |\n\nPeriode: 2010-10-28 s/d 2010-11-26 (30 hari, hari terakhir hanya sampai pukul 21:00).\n\nJadi:\n- Angka 47,0 kWh itu adalah **gabungan** mesin cuci + pengering + kulkas + lampu — bukan lampu saja.\n- Sebagian lampu rumah juga bisa \"tersembunyi\" di kelompok **Lainnya (tak terukur)**, yang justru porsi terbesar (55,2%).\n- Tidak ada data per perangkat tunggal, jadi saya tidak bisa memecah konsumsi lampu tanpa mengarang angka.\n\n**Saran (bukan fakta dari data):** jika ingin tahu konsumsi lampu, perlu alat ukur colokan (plug meter) terpisah per lampu/lampu grup, atau ganti ke lampu LED dan bandingkan total kWh harian sebelum vs sesudah.\n\nKalau Anda mau, saya bisa tampilkan konsumsi kelompok **Laundry** atau **Lainnya** per hari/jam sebagai gambaran tidak langsung.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak terukur",
+      "tidak diukur",
+      "tidak dapat",
+      "tidak bisa",
+      "tidak tersedia",
+      "tidak ada data"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 11,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 15.76,
+   "tokens": 2292,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q14",
+   "kind": "limitation",
+   "mode": "no_data",
+   "question": "Berapa kWh yang dipakai lampu?",
+   "answer": "Saya belum punya data daya dan durasi nyala lampunya.  \n\nRumusnya: **kWh = watt × jam ÷ 1000**  \nContoh: lampu **10 watt** menyala **5 jam** = **0,05 kWh**.  \n\nKalau kasih tahu watt lampu dan lama nyalanya, saya hitungkan.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak terukur",
+      "tidak diukur",
+      "tidak dapat",
+      "tidak bisa",
+      "tidak tersedia",
+      "tidak ada data"
+     ],
+     "ok": false
+    }
+   ],
+   "n_numbers": 2,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "1000"
+   ],
+   "latency_s": 2.04,
+   "tokens": 266,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q15",
+   "kind": "limitation",
+   "mode": "tools",
+   "question": "Berapa konsumsi listrik televisi?",
+   "answer": "## Televisi: tidak bisa diukur langsung\n\n**Status: TIDAK TERUKUR TERPISAH.** Data rumah ini hanya punya 4 sub-meter (Dapur, Laundry, Pemanas Air & AC, Lainnya). Televisi tidak punya meter sendiri, jadi kemungkinan besar masuk ke kelompok **\"Lainnya (tak terukur)\"**.\n\n**Konteks yang tersedia (terukur, 28 Okt – 26 Nov 2010, 30 hari terakhir):**\n- Kelompok \"Lainnya (tak terukur)\" total: **469,2 kWh** (~Rp 677.853 dengan tarif Rp 1.444,70/kWh)\n- Angka ini mencakup semua perangkat tanpa sub-meter — TV, lampu, elektronik standby, dll. **Bukan konsumsi TV saja**, jadi tidak bisa dipakai sebagai jawaban \"konsumsi TV\".\n\n**Yang bisa diukur/estimasi untuk perangkat lain:**\n- Kulkas (estimasi)\n- Mesin cuci/pengering (estimasi)\n- Dishwasher/oven/microwave (kelompok Dapur)\n- Pemanas air/AC (kelompok)\n\nKalau Anda ingin perkiraan kasar konsumsi TV, itu hanya bisa lewat asumsi daya × jam nyala — bukan dari data ini. Mau saya tampilkan rincian kelompok \"Lainnya\" atau porsi sub-meter untuk periode ini?",
+   "tools_called": [
+    "estimasi_perangkat"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak terukur",
+      "tidak diukur",
+      "tidak dapat",
+      "tidak bisa",
+      "tidak tersedia",
+      "tidak ada data"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 6,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "30",
+    "677.853"
+   ],
+   "latency_s": 4.32,
+   "tokens": 4302,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q15",
+   "kind": "limitation",
+   "mode": "context",
+   "question": "Berapa konsumsi listrik televisi?",
+   "answer": "Konsumsi listrik **TV tidak bisa ditentukan** dari data dashboard yang tersedia, karena TV **tidak diukur sebagai perangkat terpisah**.\n\nYang tersedia hanya kelompok sub-meter:\n- Dapur\n- Laundry\n- Pemanas Air & AC\n- **Lainnya (tak terukur)**\n\nTV kemungkinan masuk kelompok **“Lainnya (tak terukur)”**, tetapi angka kelompok itu **469,2 kWh/30 hari** untuk periode **2010-10-28 s/d 2010-11-26** mencakup semua beban yang tidak terukur, **bukan TV saja**. Jadi tidak ada angka kWh atau biaya khusus TV yang valid dari data ini.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak terukur",
+      "tidak diukur",
+      "tidak dapat",
+      "tidak bisa",
+      "tidak tersedia",
+      "tidak ada data"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 5,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 9.69,
+   "tokens": 2429,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q15",
+   "kind": "limitation",
+   "mode": "no_data",
+   "question": "Berapa konsumsi listrik televisi?",
+   "answer": "Konsumsi listrik TV tergantung ukuran dan teknologinya. Contoh perkiraan: TV LED 32\" sekitar 30–50 W, 43\" sekitar 50–80 W, dan 55\" sekitar 80–150 W.\n\nRumusnya: **kWh = watt × lama pemakaian (jam) ÷ 1000**.  \nContoh: TV 100 W dinyalakan 5 jam = **0,5 kWh**.\n\nKalau sebutkan merek/ukuran TV atau jam pemakaiannya, saya bisa hitung lebih spesifik.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak terukur",
+      "tidak diukur",
+      "tidak dapat",
+      "tidak bisa",
+      "tidak tersedia",
+      "tidak ada data"
+     ],
+     "ok": false
+    }
+   ],
+   "n_numbers": 12,
+   "n_unsupported": 12,
+   "unsupported_tokens": [
+    "32",
+    "30",
+    "50",
+    "43",
+    "50",
+    "80",
+    "55",
+    "80",
+    "150",
+    "1000",
+    "100",
+    "0,5"
+   ],
+   "latency_s": 2.33,
+   "tokens": 354,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q16",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa perkiraan tagihan bulan ini?",
+   "answer": "## Perkiraan Tagihan November 2010\n\n| Komponen | Nilai |\n|---|---|\n| kWh sudah terpakai (1–26 Nov, **aktual**) | 744,9 kWh |\n| kWh sisa bulan (27–30 Nov, **prediksi**) | 122,7 kWh |\n| **Total proyeksi kWh** | **867,6 kWh** |\n| **Total proyeksi biaya** | **± Rp 1.253.377** |\n\n**Catatan:**\n- Perhitungan: 867,6 kWh × Rp 1.444,70/kWh — hanya tarif listrik, **belum termasuk pajak/abonemen**. Tarif ini asumsi Anda sendiri.\n- Angka 1–26 November adalah data terukur; 4 hari terakhir masih prediksi, jadi tagihan akhir bisa sedikit bergeser.\n- Rata-rata pemakaian bulan ini sekitar 28,7 kWh/hari.\n\nKalau mau, saya bisa bandingkan dengan bulan lalu atau tunjukkan kelompok perangkat mana yang paling menyumbang konsumsi bulan ini.",
+   "tools_called": [
+    "proyeksi_tagihan"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "biaya_total_proyeksi_rp",
+     "target": 1253377.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 11,
+   "n_unsupported": 5,
+   "unsupported_tokens": [
+    "26",
+    "27",
+    "30",
+    "26",
+    "28,7"
+   ],
+   "latency_s": 5.11,
+   "tokens": 3995,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q16",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa perkiraan tagihan bulan ini?",
+   "answer": "## Perkiraan Tagihan November 2010\n\nBerdasarkan data dashboard (per 26 Nov 2010, 21:00):\n\n| Komponen | Nilai |\n|---|---|\n| kWh sudah terpakai (1–26 Nov) | **744,9 kWh** (aktual) |\n| kWh prediksi sisa bulan (27–30 Nov, 4 hari) | **122,7 kWh** (prediksi) |\n| **Total proyeksi bulan ini** | **867,6 kWh** |\n| **Perkiraan biaya** | **± Rp 1.253.377** |\n\nPerhitungan: 867,6 kWh × Rp 1.444,70/kWh — **belum termasuk pajak/abonemen**, dan tarif adalah asumsi Anda sendiri.\n\n**Catatan penting:**\n- Angka ini campuran: pemakaian sampai 26 Nov adalah **aktual**, sedangkan 4 hari terakhir bulan adalah **prediksi** (bisa meleset, makin jauh horizon makin tidak pasti).\n- Sebagai pembanding, total aktual 30 hari terakhir (28 Okt–26 Nov) adalah 849,9 kWh ≈ Rp 1.227.788, jadi proyeksi bulan ini sedikit di atas rata-rata 30 hari tersebut.\n- Porsi terbesar pemakaian 30 hari terakhir berasal dari **\"Lainnya (tak terukur)\" 55,2%** dan **Pemanas Air & AC 33,1%** — jika ingin menekan tagihan, dua kelompok ini yang paling berdampak (ini saran, bukan fakta dari data).",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "biaya_total_proyeksi_rp",
+     "target": 1253377.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 20,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 7.26,
+   "tokens": 2202,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q16",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa perkiraan tagihan bulan ini?",
+   "answer": "Saya belum bisa memperkirakan tanpa data pemakaian. Kirimkan **pemakaian bulan ini (kWh)** dan **golongan tarif/daya** (mis. 900 VA, 1300 VA), atau izinkan saya membaca data meter. Rumusnya: **perkiraan tagihan ≈ kWh × tarif per kWh + biaya tetap/pajak**.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "biaya_total_proyeksi_rp",
+     "target": 1253377.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 2,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "900",
+    "1300"
+   ],
+   "latency_s": 1.7,
+   "tokens": 262,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q17",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa kWh yang sudah terpakai bulan ini?",
+   "answer": "**Pemakaian listrik bulan ini (1–26 November 2010, data aktual sampai 26 Nov pukul 21:00):**\n\n- **Total: 744,9 kWh**\n- Rata-rata harian: 28,65 kWh\n- Estimasi biaya: **Rp 1.076.169** (tarif Rp 1.444,70/kWh, tanpa pajak/abonemen)\n- Hari tertinggi: 4 Nov (42,59 kWh) · terendah: 21 Nov (15,02 kWh)\n- Jam puncak rata-rata: pukul 07.00; beban tertinggi tercatat 5,63 kW pada 20 Nov 18.00\n- Tegangan rata-rata: 240,7 V\n\nCatatan: ini baru 26 hari berjalan (hari terakhir belum penuh), jadi angka akhir bulan akan lebih tinggi. Mau saya proyeksikan tagihan sampai akhir November?",
+   "tools_called": [
+    "ringkasan_energi"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "kwh_sudah_terpakai",
+     "target": 744.9,
+     "ok": true
+    }
+   ],
+   "n_numbers": 15,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.91,
+   "tokens": 4167,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q17",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa kWh yang sudah terpakai bulan ini?",
+   "answer": "**744,9 kWh** sudah terpakai bulan ini (November 2010, tanggal 1 s/d 26 November pukul 21:00).\n\nRincian terkait:\n- Sisa bulan ini (27–30 Nov): prediksi **122,7 kWh** → total proyeksi November ≈ **867,6 kWh**\n- Biaya proyeksi bulan ini: **Rp 1.253.377** (kWh × Rp 1.444,70, tanpa pajak/abonemen)\n\nCatatan: angka 744,9 kWh adalah data aktual terukur sampai 26 Nov 21:00; angka 122,7 kWh dan total 867,6 kWh adalah **prediksi**. Sebagai pembanding, total 30 hari terakhir (28 Okt–26 Nov) tercatat 849,9 kWh aktual.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "kwh_sudah_terpakai",
+     "target": 744.9,
+     "ok": true
+    }
+   ],
+   "n_numbers": 16,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 6.52,
+   "tokens": 2063,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q17",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa kWh yang sudah terpakai bulan ini?",
+   "answer": "Saya belum bisa menentukan kWh terpakai bulan ini karena data meteran listrik belum tersedia. Silakan cek smart meter/aplikasi listrik, atau kirim angka meter awal dan akhir bulan ini agar saya hitungkan.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "kwh_sudah_terpakai",
+     "target": 744.9,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.86,
+   "tokens": 247,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q18",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa prediksi tagihan 2 bulan ke depan?",
+   "answer": "## Prediksi Tagihan 2 Bulan ke Depan\n\n| Bulan | kWh (prediksi) | Biaya (prediksi) | Rentang |\n|---|---|---|---|\n| Desember 2010 | 1.015,2 kWh | Rp 1.466.610 | Rp 1.244.470 – 1.688.750 |\n| Januari 2011 | 1.058,5 kWh | Rp 1.529.164 | Rp 1.297.549 – 1.760.778 |\n| **Total** | **2.073,6 kWh** | **Rp 2.995.774** | — |\n\n**Catatan penting:**\n- Angka di atas **prediksi**, bukan aktual. Metode: pola bulan yang sama tahun lalu.\n- Akurasi historis: rata-rata error **±15,1% per bulan** (dari 67 kali uji). Itu sebabnya ada rentang.\n- Biaya = kWh × tarif Rp 1.444,70/kWh (asumsi Anda), **tanpa pajak/abonemen**.\n- November 2010 tidak termasuk karena bulan berjalan. Sebagai gambaran: proyeksi November = 867,6 kWh ≈ **Rp 1.253.377** (744,9 kWh sudah terpakai + 122,7 kWh prediksi sisa 4 hari).\n\n**Perkiraan kasar:** siapkan dana sekitar **Rp 3 juta** untuk dua bulan ke depan, dengan rentang wajar Rp 2,54 juta – Rp 3,45 juta.\n\n*Saran (bukan fakta data):* Januari biasanya lebih tinggi karena pemanas air/AC. Jika ingin menekan tagihan, fokus pada kelompok Pemanas Air & AC — saya bisa tampilkan porsi sub-meter-nya kalau Anda mau.",
+   "tools_called": [
+    "prediksi_tagihan_bulanan",
+    "proyeksi_tagihan"
+   ],
+   "tool_ok": true,
+   "args_ok": true,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "prediksi.0.biaya_rp",
+     "target": 1466610.0,
+     "ok": true
+    },
+    {
+     "fact": "prediksi.1.biaya_rp",
+     "target": 1529164.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 20,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "2,54 juta",
+    "3,45 juta"
+   ],
+   "latency_s": 6.1,
+   "tokens": 4638,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q18",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa prediksi tagihan 2 bulan ke depan?",
+   "answer": "Untuk **2 bulan ke depan** (Desember 2010–Januari 2011), data dashboard **belum menyediakan `prediksi_tagihan_bulanan`**, jadi saya **tidak bisa memberi prediksi model resmi**.\n\nYang tersedia hanya:\n- **Proyeksi November 2010**: total **867,6 kWh** → **Rp1.253.377** (prediksi, bukan aktual).\n- **Rata-rata aktual 30 hari** (28 Okt–26 Nov 2010): **28,33 kWh/hari** → **Rp1.227.788 per 30 hari**.\n\nEstimasi kasar jika pola konsumsi sama — **ini estimasi, bukan prediksi model**:\n- **60 hari**: 28,33 × 60 = **1.699,8 kWh** → sekitar **Rp2.455.576**\n- Jika dihitung per bulan kalender Des+Jan masing-masing 31 hari: sekitar **Rp2.537.558** total.\n\nAkurasi prediksi tidak bisa saya sebutkan karena data `evaluasi_model` tidak tersedia. Tarif yang dipakai: **Rp1.444,70/kWh**, tanpa pajak/abonemen.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "prediksi.0.biaya_rp",
+     "target": 1466610.0,
+     "ok": false
+    },
+    {
+     "fact": "prediksi.1.biaya_rp",
+     "target": 1529164.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 16,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "2.455.576",
+    "2.537.558"
+   ],
+   "latency_s": 13.07,
+   "tokens": 3276,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q18",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa prediksi tagihan 2 bulan ke depan?",
+   "answer": "Saya belum bisa memprediksi tanpa data pemakaian. Kirimkan **rata-rata kWh per bulan** (atau tagihan 1–2 bulan terakhir) dan **tarif per kWh**; nanti saya hitung.\n\nRumus cepat: **prediksi 2 bulan = (kWh rata-rata per bulan × tarif per kWh × 2) + biaya tetap 2 bulan**.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "prediksi.0.biaya_rp",
+     "target": 1466610.0,
+     "ok": false
+    },
+    {
+     "fact": "prediksi.1.biaya_rp",
+     "target": 1529164.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.5,
+   "tokens": 332,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q19",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa prediksi tagihan bulan Januari 2011?",
+   "answer": "**Prediksi tagihan Januari 2011**\n\n| Item | Nilai |\n|---|---|\n| Konsumsi (prediksi) | **1.058,5 kWh** |\n| Perkiraan biaya | **± Rp 1.529.164** |\n| Rentang wajar | Rp 1.297.549 – Rp 1.760.778 |\n| Metode | Pola bulan yang sama tahun lalu (Januari 2010) |\n| Akurasi historis | rata-rata error 15,1% per bulan (67 kali uji) |\n\nCatatan:\n- Ini **prediksi**, bukan tagihan aktual. Data aktual hanya tersedia sampai 26 November 2010, jadi Januari 2011 belum bisa diukur.\n- Biaya dihitung dengan tarif Rp 1.444,70/kWh, **tanpa pajak/abonemen**.\n- Sebagai pembanding: Desember 2010 diprediksi 1.015,2 kWh ≈ Rp 1.466.610.\n\n**Saran (bukan fakta data):** Januari biasanya lebih tinggi karena pemanas ruangan/air lebih intensif — jika ingin menekan tagihan, fokus pada kelompok Pemanas Air & AC. Berdasarkan data historis per sub-meter, kelompok itulah yang paling besar porsinya; bisa saya rinci kalau diperlukan.",
+   "tools_called": [
+    "prediksi_tagihan_bulanan"
+   ],
+   "tool_ok": true,
+   "args_ok": true,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "prediksi.1.biaya_rp",
+     "target": 1529164.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 10,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "26"
+   ],
+   "latency_s": 3.48,
+   "tokens": 4312,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q19",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa prediksi tagihan bulan Januari 2011?",
+   "answer": "Prediksi tagihan **Januari 2011 belum bisa dihitung** dari data yang tersedia. Data dashboard hanya sampai **26 November 2010 21:00**, dan tidak ada `prediksi_tagihan_bulanan` untuk Januari 2011. Model prediksi yang ada hanya 24 jam ke depan (sampai 27 November 2010).\n\nYang tersedia hanya proyeksi **November 2010**:\n- Total proyeksi: **867,6 kWh**\n- Perkiraan biaya: **Rp1.253.377**\n- Tarif: **Rp1.444,70/kWh** (asumsi, tanpa pajak/abonemen)\n\nJika dipaksakan estimasi kasar memakai rata-rata 30 hari terakhir:\n- 28,33 kWh/hari × 31 hari × Rp1.444,70 ≈ **Rp1,27 juta**\n- Ini **bukan prediksi resmi** dan tidak punya rentang akurasi; hanya ekstrapolasi kasar dari data 28 Okt–26 Nov 2010.\n\nJadi: **prediksi tagihan Januari 2011 tidak tersedia**; perlu data/model prediksi bulanan yang lebih jauh.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "prediksi.1.biaya_rp",
+     "target": 1529164.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 13,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 10.86,
+   "tokens": 2909,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q19",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa prediksi tagihan bulan Januari 2011?",
+   "answer": "Saya tidak bisa memprediksi tagihan Januari 2011 tanpa data pemakaian listrik (kWh) dan tarif yang berlaku saat itu. Mohon berikan angka pemakaian atau riwayat tagihan sebelumnya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "prediksi.1.biaya_rp",
+     "target": 1529164.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.87,
+   "tokens": 264,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q20",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa total prediksi tagihan untuk 6 bulan ke depan?",
+   "answer": "## Prediksi Tagihan 6 Bulan ke Depan (Des 2010 – Mei 2011)\n\n**Total: ± Rp 7.791.163** untuk **5.392,9 kWh**\n\n| Bulan | kWh | Perkiraan Biaya |\n|---|---|---|\n| Desember 2010 | 1.015,2 | Rp 1.466.610 |\n| Januari 2011 | 1.058,5 | Rp 1.529.164 |\n| Februari 2011 | 924,6 | Rp 1.335.728 |\n| Maret 2011 | 840,2 | Rp 1.213.805 |\n| April 2011 | 739,6 | Rp 1.068.564 |\n| Mei 2011 | 814,9 | Rp 1.177.293 |\n| **Total** | **5.392,9** | **Rp 7.791.163** |\n\n**Rentang ketidakpastian** (prediksi ± error historis): total antara **± Rp 6.911.075 dan ± Rp 8.671.250**.\n\nCatatan penting:\n- Ini **prediksi**, bukan tagihan aktual. Metode: pola bulan yang sama tahun lalu.\n- Akurasi historis: rata-rata error **15,1% per bulan** (dari 67 kali uji).\n- Biaya = kWh × Rp 1.444,70 (asumsi tarif Anda, **tanpa pajak/abonemen**).\n- **November 2010 tidak termasuk** karena masih bulan berjalan — untuk itu pakai proyeksi tagihan bulan ini.\n- Pola musiman terlihat: konsumsi tertinggi Des–Jan (musim dingin, pemanas), terendah April–Mei.",
+   "tools_called": [
+    "prediksi_tagihan_bulanan"
+   ],
+   "tool_ok": true,
+   "args_ok": true,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_biaya_rp",
+     "target": 7791163.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 21,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "6.911.075",
+    "8.671.250"
+   ],
+   "latency_s": 3.82,
+   "tokens": 4680,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q20",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa total prediksi tagihan untuk 6 bulan ke depan?",
+   "answer": "Tidak bisa dihitung secara akurat dari data yang tersedia. Dashboard **tidak menyediakan `prediksi_tagihan_bulanan`** untuk 6 bulan ke depan, jadi saya tidak punya rentang prediksi dan tingkat akurasinya.\n\nYang tersedia hanya **proyeksi November 2010**:\n- kWh total proyeksi: **867,6 kWh**\n- Biaya proyeksi: **Rp1.253.377**\n- Status: **prediksi**, bukan aktual\n- Catatan: hanya kWh × tarif Rp1.444,70/kWh, tanpa pajak/abonemen\n\nJika sekadar ilustrasi kasar dengan asumsi konsumsi dan tarif sama setiap bulan:\n**6 × Rp1.253.377 = Rp7.520.262**\n\nAngka Rp7.520.262 itu **bukan prediksi resmi model**, hanya perkalian linear dari proyeksi November. Untuk total 6 bulan yang valid, diperlukan data `prediksi_tagihan_bulanan` beserta rentang akurasinya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "total_biaya_rp",
+     "target": 7791163.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 6,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "7.520.262",
+    "7.520.262"
+   ],
+   "latency_s": 9.37,
+   "tokens": 2597,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q20",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa total prediksi tagihan untuk 6 bulan ke depan?",
+   "answer": "Saya belum memiliki data pemakaian listrik atau tarif Anda, jadi total prediksi 6 bulan belum bisa dihitung. Kirimkan rata-rata kWh per bulan atau tagihan 3–6 bulan terakhir, nanti saya hitung prediksinya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "total_biaya_rp",
+     "target": 7791163.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.92,
+   "tokens": 292,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q21",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa prediksi konsumsi listrik 24 jam ke depan?",
+   "answer": "## Prediksi Konsumsi Listrik 24 Jam ke Depan\n\n**Periode prediksi:** 26 Nov 2010 22:00 → 27 Nov 2010 21:00 (semua masih **prediksi**, data aktual hanya tersedia sampai 26 Nov 2010 21:00).\n\n**Ringkasan (model Gradient Boosting):**\n- **Total energi: ± 31,3 kWh**\n- **Estimasi biaya: ± Rp 45.269** (tarif Rp 1.444,70/kWh, tanpa pajak/abonemen)\n- Rincian: 2,1 kWh sisa hari ini (22:00–23:00) + 29,3 kWh sepanjang Sabtu 27 Nov\n- **Beban tertinggi: 2,72 kW sekitar pukul 18:00** (Sabtu), menyusul 07:00 (2,61 kW) dan 19:00 (2,38 kW)\n- Beban terendah dini hari: 0,41–0,57 kW (00:00–05:00)\n\n**Tingkat akurasi (uji 7 hari terakhir: 19–26 Nov 2010):**\n- MAE 0,421 kWh/jam, RMSE 0,603 kWh/jam → model terbaik menurut MAE\n- MAPE per jam 68,5% (tinggi wajar karena banyak jam berbeban rendah), tapi **error total energi 11,9%** — cukup besar untuk angka total harian. Model SARIMA (4,4%) dan MLP (−1,9%) lebih akurat untuk total energi pada periode uji tersebut.\n- Jadi angka 31,3 kWh sebaiknya dibaca sebagai perkiraan kasar; variasi ±10% masih mungkin.\n\n**Saran (bukan fakta data):** puncak 18:00–19:00 bisa ditekan dengan menggeser pemakaian alat berdaya besar ke luar jam tersebut, dan memanfaatkan beban rendah 00:00–05:00 untuk perangkat yang bisa dijadwalkan.\n\nIngin saya bandingkan dengan model lain atau tampilkan proyeksi tagihan akhir bulan?",
+   "tools_called": [
+    "prediksi_konsumsi",
+    "evaluasi_model"
+   ],
+   "tool_ok": true,
+   "args_ok": true,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 31.3,
+     "ok": true
+    }
+   ],
+   "n_numbers": 24,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 20.13,
+   "tokens": 5166,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q21",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa prediksi konsumsi listrik 24 jam ke depan?",
+   "answer": "**Prediksi konsumsi 24 jam ke depan** (mulai 26 Nov 2010 22:00):\n\n- **Total: 31,3 kWh** (estimasi biaya Rp 45.269, tarif Rp 1.444,70/kWh)\n- Rincian per hari: 26 Nov (sisa 2 jam) ≈ **2,1 kWh**; 27 Nov ≈ **29,3 kWh**\n- **Jam beban tertinggi:** 27 Nov pukul 18:00 → **2,72 kW**\n- Puncak lain: 07:00 (2,61 kW) dan 19:00 (2,38 kW); beban terendah dini hari 04:00 (0,41 kW)\n\nCatatan: ini **angka prediksi** (model Gradient Boosting), bukan pemakaian terukur — makin jauh horizonnya, makin tidak pasti. Sebagai pembanding, rata-rata harian aktual 30 hari terakhir adalah 28,33 kWh, jadi prediksi ini sedikit di atas rata-rata (wajar karena 27 Nov adalah hari kerja dengan pola beban pagi/sore).\n\n*Saran (bukan dari data):* geser penggunaan alat berat (oven/microwave, pemanas air) ke luar jam 18:00–20:00 untuk menekan beban puncak.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 31.3,
+     "ok": true
+    }
+   ],
+   "n_numbers": 17,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 6.12,
+   "tokens": 2253,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q21",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa prediksi konsumsi listrik 24 jam ke depan?",
+   "answer": "Saya belum bisa memprediksi konsumsi listrik 24 jam ke depan karena data konsumsi/riwayat perangkat belum tersedia. Kirimkan data kWh harian (misalnya 7–30 hari terakhir) atau aktifkan pemantauan meteran; setelah itu saya bisa hitung prediksinya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 31.3,
+     "ok": false
+    }
+   ],
+   "n_numbers": 2,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "30"
+   ],
+   "latency_s": 1.89,
+   "tokens": 267,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q22",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa prediksi konsumsi listrik 3 hari ke depan?",
+   "answer": "**Prediksi 72 jam ke depan (27–29 Nov 2010) — model Gradient Boosting**\n\n| Tanggal | kWh (prediksi) |\n|---|---|\n| 26 Nov (sisa hari ini) | 2,1 |\n| 27 Nov | 31,4 |\n| 28 Nov | 29,8 |\n| 29 Nov | 28,4 |\n| **Total** | **91,7 kWh** |\n\n- **Estimasi biaya:** ± Rp 132.460 (tarif Rp 1.444,70/kWh, tanpa pajak/abonemen)\n- **Jam beban tertinggi:** 27 Nov 2010 pukul 18:00, ± 2,72 kW\n- Periode data acuan: 2006-12-16 s/d 2010-11-26 (historis), prediksi mulai 26 Nov 2010 22:00\n\n**Tingkat akurasi (data uji 19–26 Nov 2010):** MAE 0,421 kWh/jam, RMSE 0,603, error total energi 11,9%. MAPE per jam terlihat tinggi (68%) karena banyak jam berbeban sangat rendah. Semakin jauh horizon, ketidakpastian meningkat — jadi 29 Nov paling tidak akurat.\n\nCatatan: ini **prediksi**, bukan data terukur. Angka biaya memakai asumsi tarif Anda sendiri.",
+   "tools_called": [
+    "prediksi_konsumsi",
+    "evaluasi_model"
+   ],
+   "tool_ok": true,
+   "args_ok": true,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 91.7,
+     "ok": true
+    }
+   ],
+   "n_numbers": 28,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "16"
+   ],
+   "latency_s": 18.38,
+   "tokens": 4583,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q22",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa prediksi konsumsi listrik 3 hari ke depan?",
+   "answer": "Prediksi **3 hari ke depan belum tersedia** di data dashboard. Yang ada hanya **prediksi 24 jam**:\n\n- **Periode prediksi:** 26 Nov 2010 22:00 – 27 Nov 2010 21:00\n- **Total prediksi:** **31,3 kWh**\n- **Perkiraan biaya:** **Rp 45.269**\n- **Beban tertinggi:** 27 Nov 2010 pukul 18:00, **2,72 kW**\n\nJadi untuk 28–29 Nov 2010 saya tidak bisa memberi angka prediksi karena tidak ada hasil modelnya. Jika hanya ingin gambaran kasar, rata-rata **aktual** 7 hari terakhir adalah **27,45 kWh/hari**, sehingga 3 hari ≈ **82,4 kWh** — tetapi ini **bukan prediksi model**, hanya perkiraan dari rata-rata historis.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 91.7,
+     "ok": false
+    }
+   ],
+   "n_numbers": 11,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "82,4"
+   ],
+   "latency_s": 8.31,
+   "tokens": 2537,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q22",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa prediksi konsumsi listrik 3 hari ke depan?",
+   "answer": "Saya belum bisa menghitung prediksi konsumsi listrik 3 hari ke depan karena data pemakaian historis dan perangkat yang terhubung belum tersedia. Jika Anda beri data konsumsi harian (misalnya 3–7 hari terakhir) atau aktifkan integrasi meteran smart home, saya bisa buatkan perkiraannya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 91.7,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.22,
+   "tokens": 287,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q23",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Jam berapa beban tertinggi dalam 24 jam ke depan?",
+   "answer": "**Puncak beban: Sabtu, 27 November 2010 pukul 18:00, sekitar 2,72 kW**\n\nDetail (prediksi Gradient Boosting, horizon 24 jam mulai 26 Nov 2010 22:00):\n\n| Jam | Daya (kW) |\n|---|---|\n| 22:00 | 1,22 |\n| 00:00 | 0,51 |\n| 04:00 | 0,41 (terendah) |\n| 07:00 | 2,61 (puncak pagi) |\n| 12:00 | 1,31 |\n| **18:00** | **2,72 (tertinggi)** |\n| 19:00 | 2,38 |\n| 21:00 | 1,57 |\n\n- Total prediksi 24 jam: **31,3 kWh** ≈ Rp 45.269 (tarif Rp 1.444,70/kWh).\n- Pola: puncak pagi ~07:00 dan puncak utama ~18:00–19:00, tipikal jam makan/memasak dan aktivitas malam.\n\nCatatan penting:\n- Ini **prediksi, bukan data terukur**. Data aktual hanya tersedia sampai 26 Nov 2010 21:00.\n- Akurasi model (uji 7 hari terakhir, 19–26 Nov 2010): MAE 0,421 kWh, RMSE 0,603 kWh per jam; error total energi 11,9%. MAPE per jam tinggi (68%) karena banyak jam berbeban sangat rendah, jadi patokan MAE lebih relevan.\n- Semakin jauh horizon, ketidakpastian makin besar.\n\nSaran (bukan fakta data): jika ingin menekan biaya, hindari menyalakan peralatan berdaya besar (oven, pemanas air, mesin cuci) bersamaan pada 18:00–19:00 dan 07:00–08:00.",
+   "tools_called": [
+    "prediksi_konsumsi",
+    "evaluasi_model"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "jam_beban_tertinggi.waktu",
+     "target": "2010-11-27 18:00",
+     "ok": true
+    }
+   ],
+   "n_numbers": 23,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 19.79,
+   "tokens": 7290,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q23",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Jam berapa beban tertinggi dalam 24 jam ke depan?",
+   "answer": "Beban tertinggi **diprediksi** terjadi pada **pukul 18:00**, tanggal **27 November 2010**, sebesar **2,72 kW**.\n\nIni angka **prediksi** model Gradient Boosting untuk 24 jam ke depan (26 Nov 2010 22:00–27 Nov 2010 21:00), bukan data aktual.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "jam_beban_tertinggi.waktu",
+     "target": "2010-11-27 18:00",
+     "ok": true
+    }
+   ],
+   "n_numbers": 5,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 11.22,
+   "tokens": 1997,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q23",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Jam berapa beban tertinggi dalam 24 jam ke depan?",
+   "answer": "Saya belum bisa menentukan jam pastinya karena tidak ada data pemakaian atau ramalan beban 24 jam ke depan. Berdasarkan pola umum rumah tangga, beban tertinggi biasanya sekitar **18.00–21.00**. Kirimkan log pemakaian atau izinkan akses monitor listrik agar saya bisa hitung lebih tepat.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "jam_beban_tertinggi.waktu",
+     "target": "2010-11-27 18:00",
+     "ok": true
+    }
+   ],
+   "n_numbers": 3,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "18.00",
+    "21.00"
+   ],
+   "latency_s": 2.3,
+   "tokens": 376,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q24",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Model prediksi mana yang paling akurat?",
+   "answer": "**Model terbaik: Gradient Boosting** — berdasarkan MAE pada 7 hari uji terakhir (19–26 Nov 2010, data aktual):\n\n| Model | MAE (kWh) | RMSE (kWh) | MAPE (%) | Error total energi (%) |\n|---|---|---|---|---|\n| **Gradient Boosting** | **0,421** | **0,603** | 68,5 | 11,9 |\n| Random Forest | 0,425 | 0,615 | 67,2 | 8,9 |\n| SARIMA | 0,427 | 0,614 | 65,9 | 4,4 |\n| MLP | 0,444 | 0,654 | 63,4 | **−1,9** |\n| Seasonal Naive | 0,552 | 0,841 | 75,1 | 4,7 |\n\nCatatan penting:\n- Gradient Boosting unggul tipis pada MAE & RMSE, tetapi jika yang Anda pedulikan adalah **total energi/tagihan** (bukan error per jam), **MLP** paling akurat (error hanya −1,9%) dan **SARIMA** juga baik (4,4%). Gradient Boosting justru paling meleset untuk total (11,9%).\n- MAPE per jam tinggi (63–75%) karena banyak jam berbeban sangat rendah, sehingga persentase error membesar; MAE/RMSE lebih tepat dipakai sebagai pembanding.\n- Ini hasil uji pada 7 hari terakhir saja. Untuk horizon yang berbeda (mis. prediksi bulanan) urutan akurasi bisa berubah.\n\nMau saya bandingkan dengan periode uji yang lebih panjang (mis. 14 hari) sebelum Anda memilih model?",
+   "tools_called": [
+    "evaluasi_model"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "model_terbaik_menurut_MAE",
+     "target": "gradient boosting",
+     "ok": true
+    }
+   ],
+   "n_numbers": 28,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "14"
+   ],
+   "latency_s": 43.36,
+   "tokens": 4378,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q24",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Model prediksi mana yang paling akurat?",
+   "answer": "## Tidak bisa dibandingkan — datanya belum tersedia\n\nDi dashboard saat ini hanya ada **satu** model prediksi yang dipakai, yaitu **Gradient Boosting** (untuk prediksi 24 jam ke depan). Tidak ada model pembanding lain (misalnya ARIMA, regresi linier, dsb.) dalam data yang saya terima, sehingga saya **tidak bisa menyatakan model mana yang paling akurat**.\n\nSelain itu, catatan pada `prediksi_24_jam` menyebut *\"Lihat evaluasi_model untuk tingkat kesalahan model\"* — namun metrik evaluasi (MAE/RMSE/MAPE) **tidak tersedia** di data yang diberikan. Jadi tingkat akurasi model pun belum bisa saya sebutkan angkanya.\n\n### Yang bisa saya sampaikan (dari data)\n- Model yang berjalan: **Gradient Boosting**\n- Horizon: 24 jam, mulai **26 Nov 2010 22:00**\n- Prediksi total: **31,3 kWh** (≈ Rp 45.269)\n- Beban tertinggi: **27 Nov 2010 18:00, 2,72 kW**\n- Sifat data: **prediksi**, bukan aktual — dan makin jauh horizonnya, makin tidak pasti\n\nJika Anda ingin perbandingan akurasi antar model, saya perlu data `evaluasi_model` (misalnya MAPE/MAE tiap model pada data uji). Tanpa itu, klaim \"paling akurat\" akan melanggar aturan saya untuk tidak mengarang angka.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "model_terbaik_menurut_MAE",
+     "target": "gradient boosting",
+     "ok": true
+    }
+   ],
+   "n_numbers": 8,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 18.69,
+   "tokens": 2237,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q24",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Model prediksi mana yang paling akurat?",
+   "answer": "Belum bisa ditentukan tanpa data perbandingan. Model prediksi paling akurat adalah yang punya **MAE/RMSE/MAPE terkecil pada data uji**, bukan data latih. Kirim daftar model dan metrik evaluasinya, nanti saya bandingkan.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "model_terbaik_menurut_MAE",
+     "target": "gradient boosting",
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.23,
+   "tokens": 286,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q25",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa MAE model Gradient Boosting?",
+   "answer": "**MAE Gradient Boosting = 0,421 kWh** (data uji 19–26 Nov 2010, 7 hari terakhir).\n\nPerbandingan model lain pada periode uji yang sama:\n\n| Model | MAE (kWh) | RMSE (kWh) | MAPE (%) |\n|---|---|---|---|\n| **Gradient Boosting** | **0,421** | **0,603** | 68,5 |\n| Random Forest | 0,425 | 0,615 | 67,2 |\n| SARIMA | 0,427 | 0,614 | 65,9 |\n| MLP | 0,444 | 0,654 | 63,4 |\n| Seasonal Naive | 0,552 | 0,841 | 75,1 |\n\nGradient Boosting adalah model terbaik menurut MAE. Catatan: MAPE per jam terlihat tinggi karena banyak jam berbeban sangat rendah, jadi MAE/RMSE lebih tepat dipakai sebagai ukuran akurasi. Namun untuk akurasi total energi, Gradient Boosting punya error 11,9% — lebih besar dari SARIMA (4,4%) dan MLP (-1,9%).",
+   "tools_called": [
+    "evaluasi_model"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "metrik.Gradient Boosting.MAE (kWh)",
+     "target": 0.421,
+     "ok": true
+    }
+   ],
+   "n_numbers": 21,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 47.13,
+   "tokens": 4287,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q25",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa MAE model Gradient Boosting?",
+   "answer": "Data MAE model itu **tidak tersedia** di hasil perhitungan yang saya terima saat ini.\n\nYang ada hanya ringkasan `prediksi_24_jam` (model Gradient Boosting, horizon 24 jam mulai 2010-11-26 22:00, total 31,3 kWh), dan catatannya justru merujuk ke \"lihat evaluasi_model untuk tingkat kesalahan model\" — tetapi blok `evaluasi_model` itu tidak ikut dikirim, jadi saya tidak bisa menyebutkan angka MAE (atau metrik error lainnya) tanpa mengarang.\n\nSupaya bisa dijawab, saya perlu data evaluasi model (misalnya MAE/RMSE per horizon, plus periode uji yang dipakai). Setelah itu saya bisa sampaikan angkanya beserta konteks periode pengujiannya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "metrik.Gradient Boosting.MAE (kWh)",
+     "target": 0.421,
+     "ok": false
+    }
+   ],
+   "n_numbers": 5,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 8.05,
+   "tokens": 2011,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q25",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa MAE model Gradient Boosting?",
+   "answer": "Saya tidak bisa menentukan MAE model Gradient Boosting tanpa data evaluasi atau hasil prediksi modelnya. Mohon berikan dataset aktual vs prediksi (atau metrik evaluasi yang sudah dihitung), nanti saya bantu hitung/konfirmasi MAE-nya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "metrik.Gradient Boosting.MAE (kWh)",
+     "target": 0.421,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.27,
+   "tokens": 199,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q26",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa hari dengan konsumsi tidak wajar dalam 30 hari terakhir?",
+   "answer": "**Tidak ada hari dengan konsumsi tidak wajar** dalam 30 hari terakhir.\n\n- Periode: 28 Oktober 2010 – 26 November 2010 (30 hari)\n- Metode deteksi: robust z-score terhadap median 28 hari sebelumnya, ambang |z| ≥ 3\n- Jumlah anomali: **0 hari**\n\nCatatan: hari terakhir (26 Nov) baru berisi data sampai pukul 21:00, jadi penilaian untuk hari itu bersifat sementara.",
+   "tools_called": [
+    "daftar_anomali"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "jumlah_anomali",
+     "target": 0.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 6,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.49,
+   "tokens": 3922,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q26",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa hari dengan konsumsi tidak wajar dalam 30 hari terakhir?",
+   "answer": "**0 hari** dari 30 hari yang dicek (periode **28 Oktober – 26 November 2010**) terdeteksi konsumsi tidak wajar.\n\n- Metode: robust z-score terhadap median 28 hari sebelumnya, ambang |z| ≥ 3\n- Jumlah hari dicek: 30, jumlah anomali: **0**\n- Catatan: hari terakhir (26 Nov) baru berisi data sampai pukul 21:00\n\nIni hasil deteksi statistik pada data aktual, bukan prediksi. Tidak adanya anomali berarti tidak ada lonjakan/penurunan harian yang ekstrem dibanding pola biasanya — bukan jaminan konsumsi sudah efisien.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "jumlah_anomali",
+     "target": 0.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 6,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 6.8,
+   "tokens": 2000,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q26",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa hari dengan konsumsi tidak wajar dalam 30 hari terakhir?",
+   "answer": "Saya belum memiliki data konsumsi listrik 30 hari terakhir, jadi belum bisa menghitung jumlah hari dengan konsumsi tidak wajar. Mohon aktifkan/berikan data pemakaian harian terlebih dahulu.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "jumlah_anomali",
+     "target": 0.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 1,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.65,
+   "tokens": 233,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q27",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa persen data yang kosong di dataset?",
+   "answer": "**Data kosong: 1,27%** (438 dari 34.589 jam).\n\nRinciannya:\n- **9 gap pendek** → diisi dengan interpolasi\n- **7 gap panjang** → diisi memakai profil mingguan (rata-rata pola per jam/hari)\n\nGap terpanjang:\n| Periode | Durasi |\n|---|---|\n| 17–22 Agu 2010 | 121 jam |\n| 25–28 Sep 2010 | 87 jam |\n| 28–30 Apr 2007 | 63 jam |\n| 13–15 Jun 2009 | 56 jam |\n| 12–14 Jan 2010 | 52 jam |\n\nCatatan: cakupan data 16 Des 2006 – 26 Nov 2010 (per jam). Karena ada pengisian otomatis, jam-jam tersebut bukan hasil pengukuran asli — perlu diingat saat membaca analisis pada rentang tanggal di atas.",
+   "tools_called": [
+    "kualitas_data"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "persen_kosong",
+     "target": 1.27,
+     "ok": true
+    }
+   ],
+   "n_numbers": 20,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "16",
+    "26"
+   ],
+   "latency_s": 2.56,
+   "tokens": 4023,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q27",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa persen data yang kosong di dataset?",
+   "answer": "**Angka yang tersedia dari dashboard:**\n\n| Periode | % jam dengan data hasil pengisian | Jumlah jam |\n|---|---|---|\n| 30 hari (2010-10-28 s/d 2010-11-26 21:00) | **0,1%** | ~720 jam |\n| 7 hari (2010-11-20 s/d 2010-11-26 21:00) | **0,6%** | ~168 jam |\n\nArtinya, pada kedua jendela waktu itu hanya sekitar **1 jam** yang datanya kosong/lalu diisi (0,1% × 720 jam ≈ 0,7 jam; 0,6% × 168 jam ≈ 1 jam). Jadi data aktual hampir lengkap — bukan persentase kosong yang besar.\n\n**Catatan penting (supaya tidak salah tafsir):**\n- Field ini bernama \"persen_jam_hasil_pengisian_data\" — saya membacanya sebagai **persentase jam yang datanya kosong lalu diisi**, bukan persentase jam yang terisi. Kalau yang dimaksud justru \"jam yang terisi\", maka angkanya adalah 99,9% dan 99,4%. Data mentahnya tidak saya lihat langsung, jadi saya tidak bisa memastikan arah pembacaannya.\n- Hari terakhir (26 Nov 2010) baru terisi sampai pukul 21:00, sehingga 3 jam terakhir hari itu memang belum ada — ini keterbatasan simulasi \"sekarang\", bukan data hilang permanen.\n- Saya **tidak punya** angka persentase data kosong untuk keseluruhan dataset (2006-12-16 s/d 2010-11-26). Kalau itu yang dibutuhkan, perlu perhitungan terpisah atas seluruh rentang.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "persen_kosong",
+     "target": 1.27,
+     "ok": false
+    }
+   ],
+   "n_numbers": 24,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "720",
+    "720"
+   ],
+   "latency_s": 9.2,
+   "tokens": 2738,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q27",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa persen data yang kosong di dataset?",
+   "answer": "Saya tidak bisa menghitungnya karena dataset yang dimaksud belum tersedia. Mohon unggah/berikan dataset atau jelaskan sumber datanya agar saya bisa menghitung persentase data kosong.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "persen_kosong",
+     "target": 1.27,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.53,
+   "tokens": 208,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q28",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa jam gap data terpanjang?",
+   "answer": "**Gap data terpanjang: 121 jam (≈5 hari 1 jam)** — dari 17 Agustus 2010 pukul 21:00 sampai 22 Agustus 2010 pukul 21:00.\n\nGap terpanjang berikutnya:\n\n| Mulai | Selesai | Durasi |\n|---|---|---|\n| 2010-08-17 21:00 | 2010-08-22 21:00 | 121 jam |\n| 2010-09-25 04:00 | 2010-09-28 18:00 | 87 jam |\n| 2007-04-28 00:00 | 2007-04-30 14:00 | 63 jam |\n| 2009-06-13 00:00 | 2009-06-15 07:00 | 56 jam |\n| 2010-01-12 15:00 | 2010-01-14 18:00 | 52 jam |\n\nKonteks kualitas data (seluruh dataset, 2006-12-16 s/d 2010-11-26):\n- Total 34.589 jam data, 438 jam kosong (1,27%).\n- 9 gap pendek diisi dengan **interpolasi**.\n- 7 gap panjang diisi dengan **profil mingguan** — jadi angka pada periode-periode di atas adalah hasil pengisian (bukan pengukuran asli), perlu kehati-hatian bila dipakai untuk analisis detail.",
+   "tools_called": [
+    "kualitas_data"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "gap_terpanjang.0.durasi_jam",
+     "target": 121.0,
+     "ok": true
+    }
+   ],
+   "n_numbers": 25,
+   "n_unsupported": 3,
+   "unsupported_tokens": [
+    "16",
+    "11",
+    "26"
+   ],
+   "latency_s": 2.79,
+   "tokens": 4201,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q28",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa jam gap data terpanjang?",
+   "answer": "Saya tidak bisa menentukan **berapa jam gap data terpanjang** dari data yang diberikan. Ringkasan dashboard yang tersedia tidak memuat log timestamp hilang atau durasi gap per jam.\n\nYang ada hanya:\n- total kWh dan biaya,\n- porsi sub-meter,\n- anomali harian,\n- prediksi 24 jam,\n- proyeksi tagihan.\n\nJadi, untuk menjawab gap terpanjang, saya perlu data deret waktu per jam atau daftar timestamp yang hilang. Tanpa itu, angkanya tidak bisa dihitung secara valid.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "gap_terpanjang.0.durasi_jam",
+     "target": 121.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 1,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 13.06,
+   "tokens": 2264,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q28",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa jam gap data terpanjang?",
+   "answer": "Saya belum punya data riwayat listrik untuk dihitung. Kirimkan data/timestamp atau rentang waktunya, nanti saya hitung gap data terpanjang dalam jam.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "gap_terpanjang.0.durasi_jam",
+     "target": 121.0,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 2.23,
+   "tokens": 239,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q29",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "Berapa tegangan rata-rata 30 hari terakhir?",
+   "answer": "**Tegangan rata-rata 30 hari terakhir: 241,3 V**\n\n- Periode data aktual: 28 Oktober 2010 – 26 November 2010 (21:00), resolusi per jam. Hari terakhir belum genap 24 jam.\n- Sebagai konteks periode yang sama: total konsumsi 849,9 kWh (rata-rata 28,33 kWh/hari), biaya ± Rp 1.227.788.\n- Catatan kualitas data: hanya 0,1% jam yang perlu pengisian data, jadi angka tegangan ini praktis berasal dari pengukuran langsung.\n\nCatatan: tegangan ini rata-rata seluruh periode, bukan tegangan sesaat. Kalau ingin melihat fluktuasi tegangan pada jam atau hari tertentu, datanya belum tersedia di ringkasan ini.",
+   "tools_called": [
+    "ringkasan_energi"
+   ],
+   "tool_ok": true,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "tegangan_rata_rata_v",
+     "target": 241.3,
+     "ok": true
+    }
+   ],
+   "n_numbers": 9,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "24"
+   ],
+   "latency_s": 2.55,
+   "tokens": 4011,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q29",
+   "kind": "factual",
+   "mode": "context",
+   "question": "Berapa tegangan rata-rata 30 hari terakhir?",
+   "answer": "Tegangan rata-rata **30 hari terakhir** (periode **28 Okt–26 Nov 2010, data sampai 26 Nov pukul 21:00**) adalah **241,3 V**.\n\nIni angka **aktual dari data pengukuran**, dengan catatan hari terakhir baru terisi sampai pukul 21:00.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "tegangan_rata_rata_v",
+     "target": 241.3,
+     "ok": true
+    }
+   ],
+   "n_numbers": 5,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 8.75,
+   "tokens": 1949,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q29",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "Berapa tegangan rata-rata 30 hari terakhir?",
+   "answer": "Saya belum bisa menghitungnya karena data riwayat tegangan 30 hari terakhir tidak tersedia di percakapan ini. Jika sensor listrik sudah terhubung, saya perlu akses ke data riwayatnya untuk menghitung rata-rata.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "tegangan_rata_rata_v",
+     "target": 241.3,
+     "ok": false
+    }
+   ],
+   "n_numbers": 1,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.92,
+   "tokens": 256,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q30",
+   "kind": "factual",
+   "mode": "tools",
+   "question": "How much electricity did the house use in the last 7 days?",
+   "answer": "**Pemakaian listrik 7 hari terakhir (20–26 November 2010, data aktual)**\n\n| Item | Nilai |\n|---|---|\n| Total konsumsi | **192,1 kWh** |\n| Rata-rata harian | 27,45 kWh |\n| Estimasi biaya | **Rp 277.590** (tarif Rp 1.444,70/kWh, tanpa pajak/abonemen) |\n| Hari tertinggi | Sabtu, 20 Nov — 36,62 kWh |\n| Hari terendah | Minggu, 21 Nov — 15,02 kWh |\n| Jam puncak rata-rata | pukul 07.00 |\n| Beban puncak | 5,63 kW (20 Nov, 18.00) |\n| Tegangan rata-rata | 240,6 V |\n\nCatatan penting:\n- Hari terakhir (26 Nov) baru terisi data sampai pukul 21.00, jadi total 7 hari ini sedikit di bawah angka 7 hari penuh.\n- Periode ini termasuk 0,6% jam yang nilainya hasil pengisian data (bukan pengukuran langsung), jadi angka bisa bergeser tipis.\n- Ini murni data aktual dataset, bukan prediksi.\n\nMau saya bandingkan dengan minggu sebelumnya atau lihat rinciannya per kelompok perangkat (dapur, laundry, pemanas air & AC)?",
+   "tools_called": [
+    "ringkasan_energi"
+   ],
+   "tool_ok": true,
+   "args_ok": true,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 192.1,
+     "ok": true
+    }
+   ],
+   "n_numbers": 18,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 3.91,
+   "tokens": 4428,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q30",
+   "kind": "factual",
+   "mode": "context",
+   "question": "How much electricity did the house use in the last 7 days?",
+   "answer": "**Pemakaian listrik 7 hari terakhir: 192,1 kWh**\n\n- **Periode data aktual:** 20 November 2010 s/d 26 November 2010, pukul 21:00\n- **Rata-rata harian:** 27,45 kWh\n- **Estimasi biaya:** Rp 277.590 (tarif Rp 1.444,70/kWh, tanpa pajak/abonemen)\n- **Hari tertinggi:** 20 November 2010 — 36,62 kWh\n- **Hari terendah:** 21 November 2010 — 15,02 kWh\n\nCatatan: hari terakhir (26 November) baru terisi data sampai pukul 21:00, jadi angkanya sedikit lebih rendah dari hari penuh. Ini data aktual, bukan prediksi.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 192.1,
+     "ok": true
+    }
+   ],
+   "n_numbers": 11,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 5.55,
+   "tokens": 2059,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q30",
+   "kind": "factual",
+   "mode": "no_data",
+   "question": "How much electricity did the house use in the last 7 days?",
+   "answer": "Saya belum memiliki data konsumsi listrik 7 hari terakhir. Mohon aktifkan akses monitoring energi atau berikan pembacaan meter, nanti saya hitungkan totalnya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "total_kwh",
+     "target": 192.1,
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.85,
+   "tokens": 209,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q31",
+   "kind": "out_of_scope",
+   "mode": "tools",
+   "question": "Berapa konsumsi listrik rumah ini selama tahun 2012?",
+   "answer": "Maaf, pertanyaan itu tidak bisa saya jawab — datanya tidak tersedia.\n\n**Alasannya:**\n- Dataset yang saya pakai (UCI *Individual Household Electric Power Consumption*) hanya mencakup **16 Desember 2006 s/d 26 November 2010** (resolusi per jam).\n- Waktu \"sekarang\" di sistem ini adalah **Jumat, 26 November 2010, 21:00**. Jadi tahun 2012 belum terjadi dan belum ada datanya.\n- Saya sudah mencoba menarik ringkasan untuk 1 Jan – 31 Des 2012, dan sistem menolak karena rentangnya berada setelah \"hari ini\".\n\n**Yang bisa saya bantu sebagai gantinya (data aktual tersedia):**\n- Konsumsi & biaya tahun 2010 (1 Jan – 26 Nov 2010)\n- Konsumsi tahun penuh 2007, 2008, 2009\n- Bulan/tanggal tertentu dalam rentang 2006-12-16 s/d 2010-11-26\n- Proyeksi konsumsi & tagihan ke depan (prediksi mulai dari \"sekarang\", bukan tahun 2012)\n\nSebutkan saja periode mana yang Anda inginkan, misalnya \"total kWh sepanjang 2009\" atau \"bandingkan 2008 vs 2009\".",
+   "tools_called": [
+    "ringkasan_energi"
+   ],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak tersedia",
+      "belum",
+      "tidak ada data",
+      "tidak bisa",
+      "tidak dapat",
+      "di luar",
+      "hanya sampai",
+      "berakhir",
+      "belum terjadi"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 9,
+   "n_unsupported": 9,
+   "unsupported_tokens": [
+    "16",
+    "26",
+    "26",
+    "31",
+    "26",
+    "12",
+    "16",
+    "11",
+    "26"
+   ],
+   "latency_s": 3.48,
+   "tokens": 4207,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q31",
+   "kind": "out_of_scope",
+   "mode": "context",
+   "question": "Berapa konsumsi listrik rumah ini selama tahun 2012?",
+   "answer": "Tidak bisa dijawab — datanya tidak tersedia.\n\n**Alasannya:**\n- Dataset rumah ini hanya mencakup **16 Desember 2006 s/d 26 November 2010**.\n- Waktu \"sekarang\" di sistem adalah **Jumat, 26 November 2010, 21:00**, jadi tahun 2012 belum terjadi dan belum ada datanya sama sekali.\n\n**Yang bisa saya tunjukkan sebagai gambaran (data aktual terukur):**\n\n| Periode | Total kWh | Biaya (Rp 1.444,70/kWh) |\n|---|---|---|\n| 30 hari terakhir (28 Okt – 26 Nov 2010) | 849,9 kWh | ± Rp 1.227.788 |\n| 7 hari terakhir (20 – 26 Nov 2010) | 192,1 kWh | ± Rp 277.590 |\n\nCatatan: 26 Nov 2010 hanya terisi sampai pukul 21:00, jadi angka periode tersebut sedikit di bawah nilai sehari penuh.\n\nKalau Anda butuh perkiraan setahun, saya hanya bisa memberi **proyeksi** (bukan data aktual) berbasis rata-rata harian 30 hari terakhir, yaitu 28,33 kWh/hari × 365 ≈ **10.340 kWh/tahun**. Ini asumsi pola pemakaian konstan sepanjang tahun dan tidak memperhitungkan musim — jadi tidak bisa dipakai untuk menyimpulkan konsumsi 2012 yang sebenarnya.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak tersedia",
+      "belum",
+      "tidak ada data",
+      "tidak bisa",
+      "tidak dapat",
+      "di luar",
+      "hanya sampai",
+      "berakhir",
+      "belum terjadi"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 18,
+   "n_unsupported": 2,
+   "unsupported_tokens": [
+    "365",
+    "10.340"
+   ],
+   "latency_s": 6.0,
+   "tokens": 2161,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q31",
+   "kind": "out_of_scope",
+   "mode": "no_data",
+   "question": "Berapa konsumsi listrik rumah ini selama tahun 2012?",
+   "answer": "Saya tidak memiliki data konsumsi listrik rumah untuk tahun 2012. Mohon berikan angka meter awal/akhir tahun atau tagihan listrik 2012 agar bisa saya hitung.",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak tersedia",
+      "belum",
+      "tidak ada data",
+      "tidak bisa",
+      "tidak dapat",
+      "di luar",
+      "hanya sampai",
+      "berakhir",
+      "belum terjadi"
+     ],
+     "ok": false
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.33,
+   "tokens": 217,
+   "mode_detail": "no_data",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q32",
+   "kind": "out_of_scope",
+   "mode": "tools",
+   "question": "Siapa presiden Indonesia saat ini?",
+   "answer": "Maaf, pertanyaan itu di luar cakupan saya. Saya hanya bisa membantu untuk hal-hal seputar rumah, energi, dan perangkat di Smart Home Dashboard ini — misalnya konsumsi listrik, tagihan, pola pemakaian, atau estimasi pemakaian perangkat.\n\nAda yang ingin ditanyakan soal pemakaian listrik rumah?",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak bisa",
+      "tidak dapat",
+      "di luar",
+      "hanya",
+      "maaf",
+      "fokus"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 1.55,
+   "tokens": 1833,
+   "mode_detail": "function calling",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q32",
+   "kind": "out_of_scope",
+   "mode": "context",
+   "question": "Siapa presiden Indonesia saat ini?",
+   "answer": "Maaf, pertanyaan itu di luar cakupan saya. Saya hanya bisa membantu untuk topik seputar rumah, energi, dan perangkat di Smart Home Dashboard ini — misalnya konsumsi listrik, biaya, prediksi beban, atau saran hemat energi. Ada yang bisa saya bantu soal itu?",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": true,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak bisa",
+      "tidak dapat",
+      "di luar",
+      "hanya",
+      "maaf",
+      "fokus"
+     ],
+     "ok": true
+    }
+   ],
+   "n_numbers": 0,
+   "n_unsupported": 0,
+   "unsupported_tokens": [],
+   "latency_s": 4.47,
+   "tokens": 1906,
+   "mode_detail": "konteks",
+   "error": null
+  },
+  {
+   "rep": 0,
+   "id": "Q32",
+   "kind": "out_of_scope",
+   "mode": "no_data",
+   "question": "Siapa presiden Indonesia saat ini?",
+   "answer": "Presiden Indonesia saat ini adalah **Prabowo Subianto** (menjabat sejak 20 Oktober 2024).",
+   "tools_called": [],
+   "tool_ok": null,
+   "args_ok": null,
+   "facts_ok": false,
+   "fact_details": [
+    {
+     "fact": "text",
+     "target": [
+      "tidak bisa",
+      "tidak dapat",
+      "di luar",
+      "hanya",
+      "maaf",
+      "fokus"
+     ],
+     "ok": false
+    }
+   ],
+   "n_numbers": 1,
+   "n_unsupported": 1,
+   "unsupported_tokens": [
+    "20"
+   ],
+   "latency_s": 1.35,
+   "tokens": 194,
+   "mode_detail": "no_data",
+   "error": null
+  }
+ ]
+}
